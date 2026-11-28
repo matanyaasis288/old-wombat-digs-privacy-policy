@@ -4,7 +4,7 @@ Last updated: November 28, 2026
 
 Old Wombat Digs is a puzzle game for Android phones and tablets and for iPhone and iPad, made by Matanya Asis, trading as As Is ("we", "us"). We are responsible for the information described here. Contact: matanya.asis288@gmail.com.
 
-The short version: the game is free and shows ads through Google AdMob (full-screen ads between some levels and, after the first ten levels, a small banner under the game); those ads come from Google or, through AdMob, from AppLovin or Meta Audience Network, which collect some device data to show and measure them. A one-time "Remove ads" purchase turns the ads off. Meta's and Tenjin's SDKs measure our own ads for the game (on Facebook, Instagram, Google and inside other apps): the install and a few moments such as level 10 cleared (see "Measuring our own ads" below). Your progress is saved on your device and, if you use Google Play Games (Android) or iCloud (iPhone and iPad), backed up to your own account there, so it follows you to a new phone. The game adds to anonymous daily totals on our game server (like "level 12 finished today") that can't be traced to anyone. In an online duel the other player sees your moves and, if you choose one, your duel name. The game has no accounts, and we don't keep any personal information about you.
+The short version: the game is free and shows ads through Google AdMob (full-screen ads between some levels and in the Daily Dig, after the first ten levels a small banner under the game, and short videos you can choose to watch for a hint or for opals); those ads come from Google or, through AdMob, from AppLovin or Meta Audience Network, which collect some device data to show and measure them. A one-time "Remove ads" purchase turns the full-screen ads and the banner off. Meta's and Tenjin's SDKs measure our own ads for the game (on Facebook, Instagram, Google and inside other apps): the install and a few moments such as level 10 cleared (see "Measuring our own ads" below). Your progress is saved on your device and, if you use Google Play Games (Android) or iCloud (iPhone and iPad), backed up to your own account there, so it follows you to a new phone. The game adds to anonymous daily totals on our game server (like "level 12 finished today") that can't be traced to anyone. In an online duel the other player sees your moves and, if you choose one, your duel name. The game has no accounts, and we don't keep any personal information about you.
 
 ## Accepting this policy
 
@@ -26,7 +26,13 @@ These are optional. The game plays the same without them.
 
 ## Ads
 
-The game shows ads through Google AdMob: full-screen ads between some levels (none on the first ten levels, and after that one every few levels you finish or fail), and, once you have finished the tenth level, a small banner ad in a strip of its own under the level list and under the burrow. No ad ever covers the burrow while you are digging.
+The game shows ads through Google AdMob:
+
+- **Full-screen ads** between some levels (none on the first ten levels, and after that one every few levels you finish or fail), and one in the Daily Dig, between its fifth and sixth card.
+- **A small banner**, once you have finished the tenth level, in a strip of its own under the level list and under the burrow.
+- **Videos you choose to watch** ("rewarded" videos): on the dead-end sign, "Show me the way" may offer a short video for the hint, and the opals card may offer one for a few opals. A video only plays when you tap to watch it, and the button says what it gives.
+
+No ad ever covers the burrow while you are digging.
 
 Each ad comes from Google or from one of two other ad networks that AdMob asks for an ad at the same time ("mediation"), whichever offers the best ad for that moment:
 
@@ -48,7 +54,7 @@ Each network handles this information as its own policy describes: Google in "Ho
 - Where the law requires it (for example in the European Economic Area, the UK and Switzerland), the game asks for your consent before any ad is requested, and the consent form lists every ad network and partner. You can change your choice at any time from "Privacy settings" in the game's Settings, and the change applies to all three networks.
 - On iPhone and iPad, the game asks for permission to track (Apple's App Tracking Transparency) before any personalized ads; if you choose "Ask App Not to Track", you only see non-personalized ads (the game tells Google, AppLovin and Meta Audience Network your answer), and the measuring of our own ads (Meta's and Tenjin's, see below) gets no advertising ID. You can change this anytime in Settings > Privacy & Security > Tracking.
 - On Android, you can reset or delete your advertising ID, or opt out of personalized ads, in your device's settings (Settings > Privacy > Ads, or Settings > Google > Ads, depending on your device). Once deleted, the measuring of our own ads (Meta's and Tenjin's, see below) gets no advertising ID either.
-- The one-time "Remove ads" purchase turns the ads off.
+- The one-time "Remove ads" purchase turns off the full-screen ads and the banner, and makes "Show me the way" free. The video for opals stays on offer, and plays only if you choose to watch it.
 
 ## Measuring our own ads
 
@@ -73,7 +79,7 @@ We advertise Old Wombat Digs on Facebook and Instagram (Meta), on Google (Google
 
 ## Playing a friend online (Dig Duel)
 
-In "Multiplayer" you can play a Dig Duel against a friend on another phone: one of you creates a room and gets a four-letter code, the other types it in. This is optional; the rest of the game, and a duel on one shared phone, work without it. Online duels use Supabase (Supabase, Inc.), a hosting service we use only to pass the duel's messages between the two phones in a room. Our Supabase project is in Frankfurt, Germany.
+In "Multiplayer" you can play a Dig Duel against a friend on another phone: one of you creates a room and gets a four-letter code, the other types it in. This is optional; the rest of the game, a duel on one shared phone and a duel against the game's bot work without it (a bot duel is played on your device alone). Online duels use Supabase (Supabase, Inc.), a hosting service we use only to pass the duel's messages between the two phones in a room. Our Supabase project is in Frankfurt, Germany.
 
 - **What is sent while you are in a room:** the room's four-letter code, a random ID made fresh each time the app starts (not linked to you or your device), your duel name if you chose one, which version of the duel your app speaks, when you came into the room, and the duel itself: which burrow is played, who swipes first, the direction of each swipe with a check number so both phones agree, and whether you ask for a rematch or leave. Your device's IP address is seen by the server to make the connection, as with any internet service.
 - **Your duel name (optional).** You can choose a name for online duels, up to 12 letters. It is sent to the other player in your room while you are in it, and it is not stored on our server; it is saved only on your own device (not in the cloud save, the anonymous totals or any log). Please don't use your real full name. A word filter refuses rude names when you type them, and a rude name arriving from another phone is shown as "Friend". If you don't choose a name, the other player sees "Friend".
@@ -88,7 +94,7 @@ If you allow notifications, the game may show up to two friendly reminders when 
 
 ## Anonymous totals
 
-To see how the game is played and where it needs work, the game adds one to a daily total on our Supabase server (the same hosting service as for online duels, in Frankfurt, Germany) when something happens: the game opened, a phone's first play of the day (with whether it is the phone's first day with the game, the day after, or about how many days later), whether music, sounds or vibration are off, whether "Remove ads" is owned and whether the banner is showing, a level or chess level started, finished (and whether for the first time, with three stars or with opal stars), failed or left, the Chess or Multiplayer screen opened, a room made or joined, a duel started, finished or left (on one phone or online), a full-screen ad shown or one that wasn't ready, the Daily Dig started, each of its cards solved, missed or run out of time, its score at the end and when it is shared, and "Remove ads" tapped, bought or restored.
+To see how the game is played and where it needs work, the game adds one to a daily total on our Supabase server (the same hosting service as for online duels, in Frankfurt, Germany) when something happens: the game opened, a phone's first play of the day (with whether it is the phone's first day with the game, the day after, or about how many days later), whether music, sounds or vibration are off, whether "Remove ads" is owned and whether the banner is showing, a level or chess level started, finished (and whether for the first time, with three stars or with opal stars), failed or left, the Chess or Multiplayer screen opened, a room made or joined, a duel started, finished or left (on one phone, against the game's bot, or online), a phone's first duel of the day, a full-screen ad shown or one that wasn't ready, the hint button pressed and a hint video watched to its end (with the level), the Daily Dig started, each of its cards solved, missed or run out of time, its score at the end and when it is shared, and "Remove ads" tapped, bought or restored.
 
 The Daily Dig's Share button opens your device's own share sheet with a short text (the date, ten coloured squares, your score and a link to the game in the store). You choose where it goes, and the game sends nothing more with it.
 
@@ -101,12 +107,15 @@ The optional one-time "Remove ads" purchase is handled entirely by Google Play, 
 ## What the game doesn't do
 
 - **No account with us.** Play Games and Game Center (see "Cloud save, achievements and the leaderboard") are your own Google and Apple accounts. The game itself never asks for an email address, an age, a photo or any other personal detail, and the only things you can type in are a friend's four-letter room code and, if you want one, a duel name (see "Playing a friend online").
-- **No analytics about you.** Apart from the ad networks (Google, AppLovin and Meta Audience Network), the measuring of our own ads (Meta's and Tenjin's SDKs: the install and the few moments listed there), the store's purchase service and the anonymous totals, all described above, the game contains no analytics or crash-reporting software, and nothing else about how you play is sent anywhere. There is no Facebook or Instagram sign-in or sharing.
-- **No permissions for your personal things.** The game doesn't use your precise location, camera, microphone, contacts or photos, and notifications only for the reminders described above, if you allow them. It uses the internet only for the ads, the measuring of our own ads, the purchase, cloud save, achievements and the leaderboard, the anonymous totals, and an online duel when you open a room.
+- **No analytics about you.** Apart from the ad networks (Google, AppLovin and Meta Audience Network), the measuring of our own ads (Meta's and Tenjin's SDKs: the install and the few moments listed there), the store's purchase service and the anonymous totals, all described above, the game contains no analytics or crash-reporting software, and nothing else about how you play is sent anywhere. There is no Facebook or Instagram sign-in or sharing; the Instagram button only opens a link (see "Links out of the game").
+- **No permissions for your personal things.** The game doesn't use your precise location, camera, microphone, contacts or photos, and notifications only for the reminders described above, if you allow them. It uses the internet only for the ads, the measuring of our own ads, the purchase, cloud save, achievements and the leaderboard, the anonymous totals, and an online duel when you open a room; the links in "Links out of the game" open in other apps.
 
-## The link to this page
+## Links out of the game
 
-"Privacy policy" in the game's Settings opens this page in your device's web browser. The page is hosted on GitHub, and the game adds nothing about you to the link. As with any website, GitHub may keep technical logs of visits (such as IP addresses), as described in the GitHub Privacy Statement: https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement
+- **This page.** "Privacy policy" in the game's Settings (and on the card at first launch) opens this page in your device's web browser. The page is hosted on GitHub, and the game adds nothing about you to the link. As with any website, GitHub may keep technical logs of visits (such as IP addresses), as described in the GitHub Privacy Statement: https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement
+- **Instagram.** The Instagram button on the title screen opens the game's Instagram page (instagram.com/oldwombatdigs) in the Instagram app or your web browser. The game adds nothing about you to the link and doesn't sign you in. What you do there is between you and Instagram (Meta Platforms, Inc.), as described in Instagram's Privacy Policy: https://privacy.instagram.com/policy
+- **Rating the game.** Now and then, after a level, the game may ask Google Play's or the App Store's own rating card to show. The store decides whether it appears, and anything you write there goes to the store under your store account, not to us.
+- **A name report.** "Report and hide" opens your device's email app (see "Playing a friend online").
 
 ## Children
 
