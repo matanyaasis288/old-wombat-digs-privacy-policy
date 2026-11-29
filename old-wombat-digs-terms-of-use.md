@@ -16,11 +16,14 @@ The store you got the game from (Google Play or the App Store) also has its own 
 
 ## Opals, looks and duel powers
 
-Opals are found and won in the game, or given for a video you choose to watch. They have no money value, can't be bought, sold, traded or swapped for money, and are not your property: they are part of the game, which you may use as the game allows (for wombat looks and duel powers). We may change how opals, looks and powers work, for example to keep duels fair. Resetting your progress, or losing a device without a cloud save, can lose them.
+Opals are found and won in the game, given for a video you choose to watch, or bought in packs (see "Purchases" below). They have no money value outside the game, can't be sold, traded, moved to another player or swapped back for money, and are not your property: they are part of the game, which you may use as the game allows (for wombat looks and duel powers). We may change how opals, looks and powers work, for example to keep duels fair. Resetting your progress, or losing a device without a cloud save, can lose them.
 
-## The "Remove ads" purchase
+## Purchases
 
-"Remove ads" is a one-time purchase handled by Google Play or the App Store, under their terms; refunds go through the store. It turns off the full-screen ads and the banner; videos you choose to watch (for opals) are still offered. It never opens or skips levels.
+Purchases are handled by Google Play or the App Store, under their terms; refunds go through the store. Nothing you buy opens or skips levels.
+
+- "Remove ads" is a one-time purchase. It turns off the full-screen ads and the banner; videos you choose to watch (for opals) are still offered. "Restore purchases" brings it back on a new device.
+- Opal packs (100, 350, 650 or 1,400 opals) are bought each time and added to your opals at once. Like the opals you find, they are spent in the game and follow you to your other devices through the cloud save described in the Privacy Policy; "Restore purchases" can't bring back opals already added, and losing a device without a cloud save can lose them.
 
 ## Ads
 
