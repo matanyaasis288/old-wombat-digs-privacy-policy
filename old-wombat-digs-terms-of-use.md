@@ -28,7 +28,7 @@ The game is free and shows ads from Google AdMob and, through AdMob, AppLovin an
 
 ## Playing online and duel names
 
-Online Dig Duels are played with friends by a room code. When you choose a duel name or play online:
+Online Dig Duels are played with friends by a room code, or with another player found by "Find a player". When you choose a duel name or play online:
 
 - Don't use a name that is rude, hurtful, hateful, sexual, threatening, that pretends to be someone else, or that shares anyone's personal details (including your own full name).
 - Don't cheat, use modified versions of the game, or try to disrupt rooms, other players or our servers.
