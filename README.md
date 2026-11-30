@@ -3,3 +3,14 @@
 The privacy policy of the game Old Wombat Digs: [old-wombat-digs-privacy-policy.md](old-wombat-digs-privacy-policy.md)
 
 Its terms of use: [old-wombat-digs-terms-of-use.md](old-wombat-digs-terms-of-use.md)
+
+These two pages are the policy and terms of the version in the stores now (the stores link them).
+
+Each version of the policy is also kept in `versions/v<N>/`, and each version of the app opens its own:
+
+| Version | Policy | Terms |
+|---|---|---|
+| 12 | [policy](versions/v12/old-wombat-digs-privacy-policy.md) | [terms](versions/v12/old-wombat-digs-terms-of-use.md) |
+| 11 | [policy](versions/v11/old-wombat-digs-privacy-policy.md) | [terms](versions/v11/old-wombat-digs-terms-of-use.md) |
+
+When a new app version reaches the stores, its version's pages are copied over the two pages above.
