@@ -1,6 +1,6 @@
 # Old Wombat Digs: Privacy Policy
 
-Last updated: November 29, 2026
+Last updated: December 2, 2026
 
 Old Wombat Digs is a puzzle game for Android phones and tablets and for iPhone and iPad, made by Matanya Asis, trading as As Is ("we", "us"). We are responsible for the information described here. Contact: matanya.asis288@gmail.com.
 
@@ -79,7 +79,7 @@ We advertise Old Wombat Digs on Facebook and Instagram (Meta), on Google (Google
 
 ## Playing a friend online (Dig Duel)
 
-In "Multiplayer" you can play a Dig Duel against a friend on another phone: one of you creates a room and gets a four-letter code, the other types it in. This is optional; the rest of the game, a duel on one shared phone and a duel against the game's bot work without it (a bot duel is played on your device alone). Online duels use Supabase (Supabase, Inc.), a hosting service we use only to pass the duel's messages between the two phones in a room. Our Supabase project is in Frankfurt, Germany.
+In "Multiplayer" you can play a Dig Duel against a friend on another phone: one of you creates a room and gets a four-letter code, the other types it in or scans the room's QR code with the camera (see "The camera"). This is optional; the rest of the game, a duel on one shared phone and a duel against the game's bot work without it (a bot duel is played on your device alone). Online duels use Supabase (Supabase, Inc.), a hosting service we use only to pass the duel's messages between the two phones in a room. Our Supabase project is in Frankfurt, Germany.
 
 - **What is sent while you are in a room:** the room's four-letter code, a random ID made fresh each time the app starts (not linked to you or your device), your duel name if you chose one, your digger level (see "Playing someone new online"), which version of the duel your app speaks, when you came into the room, and the duel itself: which burrow is played, who swipes first, the direction of each swipe with a check number so both phones agree, and whether you ask for a rematch or leave. Your device's IP address is seen by the server to make the connection, as with any internet service.
 - **Your duel name (optional).** You can choose a name for online duels, up to 12 letters. It is sent to the other player in your room while you are in it, and it is not stored on our server; it is saved only on your own device (not in the cloud save, the anonymous totals or any log). Please don't use your real full name. A word filter refuses rude names when you type them, and a rude name arriving from another phone is shown as "Friend". If you don't choose a name, the other player sees "Friend".
@@ -118,7 +118,8 @@ The optional purchases, the one-time "Remove ads" and the packs of opals, are ha
 
 - **No account with us.** Play Games and Game Center (see "Cloud save, achievements and the leaderboard") are your own Google and Apple accounts. The game itself never asks for an email address, an age, a photo or any other personal detail, and the only things you can type in are a friend's four-letter room code and, if you want one, a duel name (see "Playing a friend online").
 - **No analytics about you.** Apart from the ad networks (Google, AppLovin and Meta Audience Network), the measuring of our own ads (Meta's and Tenjin's SDKs: the install and the few moments listed there), the store's purchase service and the anonymous totals, all described above, the game contains no analytics or crash-reporting software, and nothing else about how you play is sent anywhere. There is no Facebook or Instagram sign-in or sharing; the Instagram button only opens a link (see "Links out of the game").
-- **No permissions for your personal things.** The game doesn't use your precise location, camera, microphone, contacts or photos, and notifications only for the reminders described above, if you allow them. It uses the internet only for the ads, the measuring of our own ads, the purchase, cloud save, achievements and the leaderboard, the anonymous totals, and an online duel when you open a room or look for a player; the links in "Links out of the game" open in other apps.
+- **No permissions for your personal things.** The game doesn't use your precise location, microphone, contacts or photos, and notifications only for the reminders described above, if you allow them. It uses the internet only for the ads, the measuring of our own ads, the purchase, cloud save, achievements and the leaderboard, the anonymous totals, and an online duel when you open a room or look for a player; the links in "Links out of the game" open in other apps.
+- **The camera.** Only if you tap the QR button on "Join room" to scan a friend's room code does the game ask to use the camera. It reads the room's code from the picture on your device; no picture or video is kept, saved or sent anywhere. You can turn the camera off for the game at any time in your device's settings and type the code instead.
 
 ## Links out of the game
 
