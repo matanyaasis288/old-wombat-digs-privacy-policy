@@ -88,6 +88,12 @@ In "Multiplayer" you can play a Dig Duel against a friend on another phone: one 
 - **Who sees it:** the other player in the same room. Anyone who knows a room's code can join it while it is open, so give a code only to the person you want to play.
 - **How long it is kept:** the messages are passed on live and are gone when the room closes. We don't store them in a database, and we don't use them for ads or profiles. Supabase may keep short-lived technical logs (such as connection records) for security, as described at https://supabase.com/privacy.
 
+## The watch app (Wear OS)
+
+Old Wombat Digs also has a small version for Wear OS watches. It shows no ads, has no purchases, doesn't add to the anonymous totals and sends nothing to us. Your progress on the watch (the levels you've finished, with your stars, and your settings) is saved on the watch only.
+
+Levels finished on the watch earn opals for the game on your phone. When you tap "Send", the watch tells your phone which of its levels you've finished, and nothing else, through Google's Wear OS connection between your own watch and phone (Google Play services). The phone adds the opals, once a level, and its cloud copy of your progress (see "Cloud save, achievements and the leaderboard") notes which watch levels have already given theirs, so a new phone doesn't give them twice. If the game isn't on your phone yet, "Send" opens its page in Google Play there instead. Uninstalling the watch app deletes what it saved.
+
 ## Reminders
 
 If you allow notifications, the game may show up to two friendly reminders when you haven't played for a while: one 2 days after you last played and one 5 days after, then nothing more until you play again (for example "Level 43 is waiting for you"). They are set by the game on your own device from your saved progress: no server sends them, and nothing about you leaves your device for them. Opening the game takes them away. Your device asks before the game can show any (after you finish level 5, never on first launch), and you can turn them off at any time with "Reminders" in the game's Settings, or in your device's settings.
