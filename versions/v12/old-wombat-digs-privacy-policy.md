@@ -96,7 +96,7 @@ In "Multiplayer" you can play a Dig Duel against a friend on another phone: one 
 - **What is sent while you look:** a random ID made fresh each time the app starts (not linked to you or your device), your digger level, which versions of the duel your app speaks, and when you started looking. Other players looking at the same time can see these, so the two of you can be paired; your duel name is not sent while you look. Once two players are paired, each phone gets a new room's code (one nobody types) and the duel goes on as in "Playing a friend online": the other player sees your moves, your digger level and your duel name if you chose one (or "Player" if you didn't).
 - **The bot is the bot.** If no one is found after about 20 seconds you are offered a duel against the game's bot, named as the bot. A bot is never shown as a person.
 - **Report and hide.** Tap the other player's name (or "Player") in the room to hide their name on your device and, if you like, to report them: your device's email app opens a message to us with the name and the room's code, which you can send or not, handled as described in "Playing a friend online".
-- **How long it is kept:** nothing about you is stored on our server (only the anonymous duel record described in "Anonymous totals"); you are in the list of players looking only while the finding page is open.
+- **How long it is kept:** nothing is stored on our server except the anonymous duel record described in "Anonymous totals", which says nothing about you; you are in the list of players looking only while the finding page is open.
 
 ## The watch app (Wear OS)
 
