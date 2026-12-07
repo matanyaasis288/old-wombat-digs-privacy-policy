@@ -1,10 +1,10 @@
 # Old Wombat Digs: Privacy Policy
 
-Last updated: December 6, 2026
+Last updated: December 7, 2026
 
 Old Wombat Digs is a puzzle game for Android phones and tablets and for iPhone and iPad, made by Matanya Asis, trading as As Is ("we", "us"). We are responsible for the information described here. Contact: matanya.asis288@gmail.com.
 
-The short version: the game is free and shows ads through Google AdMob (full-screen ads between some levels and in the Daily Dig, after the first ten levels a small banner under the game, and short videos you can choose to watch for a hint or for opals); those ads come from Google or, through AdMob, from AppLovin or Meta Audience Network, which collect some device data to show and measure them. A one-time "Remove ads" purchase turns the full-screen ads and the banner off, and packs of opals can be bought too. Meta's and Tenjin's SDKs measure our own ads for the game (on Facebook, Instagram, Google and inside other apps): the install and a few moments such as level 10 cleared (see "Measuring our own ads" below). Your progress is saved on your device and, if you use Google Play Games (Android) or iCloud (iPhone and iPad), backed up to your own account there, so it follows you to a new phone. The game adds to anonymous daily totals on our game server (like "level 12 finished today") that can't be traced to anyone. In an online duel the other player sees your moves, your digger level and, if you choose one, your duel name; "Find a player" pairs you with another player of about your level. If you use "Invite a friend", our server keeps a scrambled form of your Play Games or Game Center player ID with your invite code, so you and your friend each get the prize once (see "Inviting a friend"). The game has no accounts with us, and apart from that we don't keep any personal information about you. Using the game is also covered by our Terms of Use: https://github.com/matanyaasis288/old-wombat-digs-privacy-policy/blob/main/old-wombat-digs-terms-of-use.md
+The short version: the game is free and shows ads through Google AdMob (full-screen ads between some levels and in the Daily Dig, after the first ten levels a small banner under the game, and short videos you can choose to watch for a hint or for opals); those ads come from Google or, through AdMob, from AppLovin, Meta Audience Network or (on Android) Unity Ads, which collect some device data to show and measure them. A one-time "Remove ads" purchase turns the full-screen ads and the banner off, and packs of opals can be bought too. Meta's and Tenjin's SDKs measure our own ads for the game (on Facebook, Instagram, Google and inside other apps): the install and a few moments such as level 10 cleared (see "Measuring our own ads" below). Your progress is saved on your device and, if you use Google Play Games (Android) or iCloud (iPhone and iPad), backed up to your own account there, so it follows you to a new phone. The game adds to anonymous daily totals on our game server (like "level 12 finished today") that can't be traced to anyone. In an online duel the other player sees your moves, your digger level and, if you choose one, your duel name; "Find a player" pairs you with another player of about your level. If you use "Invite a friend", our server keeps a scrambled form of your Play Games or Game Center player ID with your invite code, so you and your friend each get the prize once (see "Inviting a friend"). The game has no accounts with us, and apart from that we don't keep any personal information about you. Using the game is also covered by our Terms of Use: https://github.com/matanyaasis288/old-wombat-digs-privacy-policy/blob/main/old-wombat-digs-terms-of-use.md
 
 ## Accepting this policy
 
@@ -28,30 +28,32 @@ These are optional. The game plays the same without them.
 
 The game shows ads through Google AdMob:
 
-- **Full-screen ads** between some levels (none on the first ten levels, and after that one every few levels you finish or fail), and one in the Daily Dig, between its fifth and sixth card.
+- **Full-screen ads** between some levels (none on the first four levels, and after that one every few levels you finish or fail), and one in the Daily Dig, between its fifth and sixth card.
 - **A small banner**, once you have finished the tenth level, in a strip of its own under the level list and under the burrow.
 - **Videos you choose to watch** ("rewarded" videos): on the dead-end sign, "Show me the way" may offer a short video for the hint, and the opals card may offer one for a few opals. A video only plays when you tap to watch it, and the button says what it gives.
 
 No ad ever covers the burrow while you are digging.
 
-Each ad comes from Google or from one of two other ad networks that AdMob asks for an ad at the same time ("mediation"), whichever offers the best ad for that moment:
+Each ad comes from Google or from one of the other ad networks that AdMob asks for an ad at the same time ("mediation"), whichever offers the best ad for that moment:
 
 - **Google** (Google LLC), through AdMob,
 - **AppLovin** (AppLovin Corporation),
-- **Meta Audience Network** (Meta Platforms, Inc.), Meta's network for ads inside apps.
+- **Meta Audience Network** (Meta Platforms, Inc.), Meta's network for ads inside apps,
+- **Unity Ads** (Unity Technologies), on Android only.
 
 To show ads, limit how often you see them, measure them and prevent fraud, these ad networks may collect from your device:
 
 - your device's advertising ID and other device identifiers,
 - your IP address and the approximate location derived from it,
 - information about the ads you see and how you interact with them,
-- diagnostic and performance information about the ad service.
+- diagnostic and performance information about the ad service,
+- when and for how long the game is open (Unity Ads uses this to measure return visits and choose more fitting ads).
 
-Each network handles this information as its own policy describes: Google in "How Google uses information from sites or apps that use our services": https://policies.google.com/technologies/partner-sites and in the Google Privacy Policy: https://policies.google.com/privacy; AppLovin in its Privacy Policy: https://www.applovin.com/privacy; Meta in its Privacy Policy: https://www.facebook.com/privacy/policy. The other two networks are only asked for an ad, and are only started, after the consent step described below, and they get the same consent answer as Google. We don't receive this information and can't link it to you.
+Each network handles this information as its own policy describes: Google in "How Google uses information from sites or apps that use our services": https://policies.google.com/technologies/partner-sites and in the Google Privacy Policy: https://policies.google.com/privacy; AppLovin in its Privacy Policy: https://www.applovin.com/privacy; Meta in its Privacy Policy: https://www.facebook.com/privacy/policy; Unity in its Privacy Policy: https://unity.com/legal/game-player-and-app-user-privacy-policy. The other networks are only asked for an ad, and are only started, after the consent step described below, and they get the same consent answer as Google. We don't receive this information and can't link it to you.
 
 **Your choices**
 
-- Where the law requires it (for example in the European Economic Area, the UK and Switzerland), the game asks for your consent before any ad is requested, and the consent form lists every ad network and partner. You can change your choice at any time from "Privacy settings" in the game's Settings, and the change applies to all three networks.
+- Where the law requires it (for example in the European Economic Area, the UK and Switzerland), the game asks for your consent before any ad is requested, and the consent form lists every ad network and partner. You can change your choice at any time from "Privacy settings" in the game's Settings, and the change applies to every network.
 - On iPhone and iPad, the game asks for permission to track (Apple's App Tracking Transparency) before any personalized ads; if you choose "Ask App Not to Track", you only see non-personalized ads (the game tells Google, AppLovin and Meta Audience Network your answer), and the measuring of our own ads (Meta's and Tenjin's, see below) gets no advertising ID. You can change this anytime in Settings > Privacy & Security > Tracking.
 - On Android, you can reset or delete your advertising ID, or opt out of personalized ads, in your device's settings (Settings > Privacy > Ads, or Settings > Google > Ads, depending on your device). Once deleted, the measuring of our own ads (Meta's and Tenjin's, see below) gets no advertising ID either.
 - The one-time "Remove ads" purchase turns off the full-screen ads and the banner, and makes "Show me the way" free. The video for opals stays on offer, and plays only if you choose to watch it.
@@ -131,7 +133,7 @@ The optional purchases, the one-time "Remove ads" and the packs of opals, are ha
 ## What the game doesn't do
 
 - **No account with us.** Play Games and Game Center (see "Cloud save, achievements and the leaderboard") are your own Google and Apple accounts. The game itself never asks for an email address, an age, a photo or any other personal detail, and the only things you can type in are a friend's four-letter room code, a friend's six-letter invite code and, if you want one, a duel name (see "Playing a friend online").
-- **No analytics about you.** Apart from the ad networks (Google, AppLovin and Meta Audience Network), the measuring of our own ads (Meta's and Tenjin's SDKs: the install and the few moments listed there), the store's purchase service and the anonymous totals, all described above, the game contains no analytics or crash-reporting software, and nothing else about how you play is sent anywhere. There is no Facebook or Instagram sign-in or sharing; the Instagram button only opens a link (see "Links out of the game").
+- **No analytics about you.** Apart from the ad networks (Google, AppLovin, Meta Audience Network and, on Android, Unity Ads), the measuring of our own ads (Meta's and Tenjin's SDKs: the install and the few moments listed there), the store's purchase service and the anonymous totals, all described above, the game contains no analytics or crash-reporting software, and nothing else about how you play is sent anywhere. There is no Facebook or Instagram sign-in or sharing; the Instagram button only opens a link (see "Links out of the game").
 - **No permissions for your personal things.** The game doesn't use your precise location, microphone, contacts or photos, and notifications only for the reminders described above, if you allow them. It uses the internet only for the ads, the measuring of our own ads, the purchase, cloud save, achievements and the leaderboard, the anonymous totals, "Invite a friend" when you open it or reach digger level 3 with a friend's code, and an online duel when you open a room or look for a player; the links in "Links out of the game" open in other apps.
 - **The camera.** Only if you tap the QR button on "Join room" to scan a friend's room code, or on "Got a friend's code?" to scan a friend's invite code, does the game ask to use the camera. It reads the code from the picture on your device; no picture or video is kept, saved or sent anywhere. You can turn the camera off for the game at any time in your device's settings and type the code instead.
 
