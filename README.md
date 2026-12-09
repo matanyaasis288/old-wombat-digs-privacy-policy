@@ -10,6 +10,7 @@ Each version of the policy is also kept in `versions/v<N>/`, and each version of
 
 | Version | Policy | Terms |
 |---|---|---|
+| 15 | [policy](versions/v15/old-wombat-digs-privacy-policy.md) | [terms](versions/v15/old-wombat-digs-terms-of-use.md) |
 | 14 | [policy](versions/v14/old-wombat-digs-privacy-policy.md) | [terms](versions/v14/old-wombat-digs-terms-of-use.md) |
 | 13 | [policy](versions/v13/old-wombat-digs-privacy-policy.md) | [terms](versions/v13/old-wombat-digs-terms-of-use.md) |
 | 12 | [policy](versions/v12/old-wombat-digs-privacy-policy.md) | [terms](versions/v12/old-wombat-digs-terms-of-use.md) |
