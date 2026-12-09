@@ -1,6 +1,6 @@
 # Old Wombat Digs: Privacy Policy
 
-Last updated: December 8, 2026
+Last updated: December 9, 2026
 
 Old Wombat Digs is a puzzle game for Android phones and tablets and for iPhone and iPad, made by Matanya Asis, trading as As Is ("we", "us"). We are responsible for the information described here. Contact: matanya.asis288@gmail.com.
 
@@ -8,7 +8,7 @@ The short version: the game is free and shows ads through Google AdMob (full-scr
 
 ## Accepting this policy
 
-When you first open the game, it shows a short card that links to this policy and asks you to agree to it and to the Terms of Use (linked above) before you play. The card comes back once each time this policy changes. Ads, the measuring of our own ads and the anonymous totals described below start only after you have agreed (the cloud save in your own Google Play Games or iCloud account works from the start, as part of those accounts), and Google's consent form (where the law requires one) and Apple's tracking question come after the card. Your answer is saved on your device only. You can read this policy again at any time from "Privacy policy" in the game's Settings.
+When you first open the game, you can dig the first level straight away; then the game shows a short card that links to this policy and asks you to agree to it and to the Terms of Use (linked above) before you play on. While you dig that first level nothing is sent: no ads, no measuring and no totals. The card comes back once each time this policy changes. Ads, the measuring of our own ads and the anonymous totals described below start only after you have agreed (the cloud save in your own Google Play Games or iCloud account works from the start, as part of those accounts), and Google's consent form (where the law requires one) and Apple's tracking question come after the card. Your answer is saved on your device only. You can read this policy again at any time from "Privacy policy" in the game's Settings.
 
 ## What the game saves
 
