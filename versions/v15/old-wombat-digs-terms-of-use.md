@@ -1,6 +1,6 @@
 # Old Wombat Digs: Terms of Use
 
-Last updated: November 29, 2026
+Last updated: December 10, 2026
 
 Old Wombat Digs ("the game") is made by Matanya Asis, trading as As Is ("we", "us"). Contact: matanya.asis288@gmail.com. By playing the game you agree to these terms and to our Privacy Policy (https://github.com/matanyaasis288/old-wombat-digs-privacy-policy/blob/main/old-wombat-digs-privacy-policy.md). If you don't agree, please don't play.
 
@@ -27,7 +27,7 @@ Purchases are handled by Google Play or the App Store, under their terms; refund
 
 ## Ads
 
-The game is free and shows ads from Google AdMob and, through AdMob, AppLovin and Meta Audience Network, as the Privacy Policy describes. Ads are the advertisers' responsibility; we don't endorse what they offer.
+The game is free and shows ads through Unity LevelPlay, from Unity Ads, Meta Audience Network and AppLovin, as the Privacy Policy describes. Ads are the advertisers' responsibility; we don't endorse what they offer.
 
 ## Playing online and duel names
 
