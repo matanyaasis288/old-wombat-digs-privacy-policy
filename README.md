@@ -1,5 +1,7 @@
 # Old Wombat Digs: privacy policy and terms of use
 
+Armored Crew's own pages are in [armored-crew/](armored-crew/): its [privacy policy](armored-crew/privacy-policy.md) and [support page](armored-crew/support.md). They are separate from Old Wombat Digs' policy.
+
 The privacy policy of the game Old Wombat Digs: [old-wombat-digs-privacy-policy.md](old-wombat-digs-privacy-policy.md)
 
 Its terms of use: [old-wombat-digs-terms-of-use.md](old-wombat-digs-terms-of-use.md)
