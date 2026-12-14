@@ -18,7 +18,7 @@ Your progress (crew level, coins, tanks, crew and looks), your settings (music, 
 
 ## Anonymous daily totals
 
-Nothing is sent before you choose. After your first game, the game asks whether it may count how the game is played. If you tap ACCEPT, it sends one anonymous summary of that first game and then adds to the daily totals described below. If you tap NO THANKS, nothing is sent and the game deletes its on-device log of your first game. The game works the same either way. You can change your choice any time with the GAME STATS switch in Settings; switching it off stops all sending from then on.
+Nothing is sent before you choose. After your first game, the game asks whether it may count how the game is played. If you tap ACCEPT, the game starts adding to the anonymous daily totals described below from then on; nothing from before your choice is sent. If you tap NO THANKS, nothing is sent and the game deletes its on-device log of your first game. The game works the same either way. You can change your choice any time with the GAME STATS switch in Settings; switching it off stops all sending from then on.
 
 To learn which parts of the game work, where players stop and whether the game runs smoothly, the game adds one to a daily total on our game server when certain things happen, for example: the game was opened, a round started or finished (with the map and your place), you left a round, you went up a crew level, you opened a screen, a session lasted 1 to 3 minutes, a round ran at 45 to 55 frames a second, or the game hit an error.
 
