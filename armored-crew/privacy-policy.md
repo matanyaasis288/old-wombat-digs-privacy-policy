@@ -1,6 +1,6 @@
 # Armored Crew: Privacy Policy
 
-**Version 1, effective 13 December 2026.**
+**Version 1.1, effective 14 December 2026.**
 
 Armored Crew is a tank game for Android phones and tablets and for iPhone and iPad, made by Matanya Asis, trading as As Is ("we", "us"). We are responsible for the information described here. Contact: matanya.asis288@gmail.com.
 
@@ -9,16 +9,16 @@ Armored Crew is a tank game for Android phones and tablets and for iPhone and iP
 - The game shows **no ads** and has **no purchases** in this version.
 - There are **no accounts**, no sign-in, no chat and no typing of names. Your opponents in a round are played by the game itself, on your device.
 - We never ask for your name, email, phone number, contacts, photos, microphone or location.
-- The game adds to **anonymous daily totals** on our game server (like "a round was finished on the snow map today"). They hold no ID of any kind, so they can't be traced to you or your device.
+- **The game sends no information about you or your play.** A later version may ask whether it may add to **anonymous daily totals** on our game server (like "a round was finished on the snow map today"). It sends them **only if you agree**, and they hold no ID of any kind, so they can't be traced to you or your device.
 - Your progress and settings stay on your device.
 
 ## What stays on your device
 
 Your progress (crew level, coins, tanks, crew and looks), your settings (music, sound, vibration) and a local log of game events used for fixing bugs are saved only on your device. Uninstalling the game deletes all of it. We can't see it and can't restore it.
 
-## Anonymous daily totals
+## Anonymous daily totals (only if you agree)
 
-To learn which parts of the game work, where players stop and whether the game runs smoothly, the game adds one to a daily total on our game server when certain things happen, for example: the game was opened, a round started or finished (with the map and your place), you left a round, you went up a crew level, you opened a screen, a session lasted 1 to 3 minutes, a round ran at 45 to 55 frames a second, or the game hit an error.
+**This version of the game sends no totals at all.** A later version may ask you, in the game, whether it may send them. The game sends totals **only after you agree**, and you can change your answer at any time in Settings; if you say no, or never answer, nothing is sent. To learn which parts of the game work, where players stop and whether the game runs smoothly, the game adds one to a daily total on our game server when certain things happen, for example: the game was opened, a round started or finished (with the map and your place), you left a round, you went up a crew level, you opened a screen, a session lasted 1 to 3 minutes, a round ran at 45 to 55 frames a second, or the game hit an error.
 
 Each total is made of only: the day (UTC), the kind of event, one number for it (such as the map, a level or a band of minutes), the platform (Android or iOS) and the game's version. Nothing else is sent: no install ID, advertising ID, device ID, device model, name, country, progress or anything you typed. Every player's totals look the same, so they can't be linked to you, to your device or to each other.
 
@@ -33,7 +33,7 @@ Google Play and the App Store give developers their own reports, such as install
 - No ads and no ad or tracking SDKs, so no advertising ID is read and nothing is sold or shared for advertising.
 - No purchases. Buttons for things that will be sold later say "Coming soon" and do nothing.
 - No accounts, cloud save, chat, friends lists or online play with other people.
-- No permissions for your personal things: no location, camera, microphone, contacts or photos. The game uses the internet only for the anonymous totals and for the links in Settings.
+- No permissions for your personal things: no location, camera, microphone, contacts or photos. The game uses the internet only for the links in Settings and, if you agree to them, the anonymous totals.
 
 ## Children
 
@@ -45,7 +45,7 @@ Because the daily totals can't be linked to anyone, we hold no personal informat
 
 ## Security
 
-The totals travel encrypted (HTTPS), and the server only adds to totals: the key in the game can't read anything back.
+If you agree to them, the totals travel encrypted (HTTPS), and the server only adds to totals: the key in the game can't read anything back.
 
 ## Changes
 
