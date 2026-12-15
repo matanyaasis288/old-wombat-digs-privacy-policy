@@ -1,6 +1,6 @@
 # Armored Crew: Privacy Policy
 
-**Version 1.1, effective 14 December 2026.** (Version 1: 13 December 2026.)
+**Version 1.1, effective 15 December 2026.** (Version 1: 13 December 2026.)
 
 Armored Crew is a tank game for Android phones and tablets and for iPhone and iPad, made by Matanya Asis, trading as As Is ("we", "us"). We are responsible for the information described here. Contact: matanya.asis288@gmail.com.
 
@@ -18,6 +18,8 @@ Your progress (crew level, coins, tanks, crew and looks), your settings (music, 
 
 ## Anonymous daily totals
 
+Before your first game, the game shows this policy and asks you to agree to it. Agreeing sends nothing and turns nothing on.
+
 Nothing is sent before you choose. After your first game, the game asks whether it may count how the game is played. If you tap ACCEPT, the game starts adding to the anonymous daily totals described below from then on; nothing from before your choice is sent. If you tap NO THANKS, nothing is sent and the game deletes its on-device log of your first game. The game works the same either way. You can change your choice any time with the GAME STATS switch in Settings; switching it off stops all sending from then on.
 
 To learn which parts of the game work, where players stop and whether the game runs smoothly, the game adds one to a daily total on our game server when certain things happen, for example: the game was opened, a round started or finished (with the map and your place), you left a round, you went up a crew level, you opened a screen, a session lasted 1 to 3 minutes, a round ran at 45 to 55 frames a second, or the game hit an error.
@@ -25,6 +27,8 @@ To learn which parts of the game work, where players stop and whether the game r
 Each total is made of only: the day (UTC), the kind of event, one number for it (such as the map, a level or a band of minutes), the platform (Android or iOS) and the game's version. Nothing else is sent: no install ID, advertising ID, device ID, device model, name, country, progress or anything you typed. Every player's totals look the same, so they can't be linked to you, to your device or to each other.
 
 The server is run for us by Supabase (in Frankfurt, Germany). As with any internet connection, your IP address reaches the server so it can answer, but the game's totals don't store it, and we never use it to find out where you are. If the game is offline, nothing is sent and nothing is saved for later. Because the totals can't be linked to anyone, totals already sent can't be picked out or removed. Supabase's privacy policy: https://supabase.com/privacy
+
+We count only with your consent (in the EU, the UK and Switzerland, the legal basis is your consent, GDPR Article 6(1)(a)), and you can withdraw it at any time with the GAME STATS switch. The totals are kept for as long as they help us improve the game.
 
 ## Statistics from the stores
 
