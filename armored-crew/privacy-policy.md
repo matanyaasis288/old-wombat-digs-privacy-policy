@@ -1,12 +1,12 @@
 # Armored Crew: Privacy Policy
 
-**Version 2, effective 15 December 2026.** (Version 1.1: 15 December 2026; Version 1: 13 December 2026.) The parts about rewarded videos and online play apply only to versions of the game that have them; a version without them never sends what those parts describe. When a new version changes what the game sends, it asks you again before sending anything.
+**Version 2.1, effective [the day the iPhone and iPad version with rewarded videos reaches the App Store].** (Version 2: 15 December 2026; Version 1.1: 15 December 2026; Version 1: 13 December 2026.) The parts about rewarded videos and online play apply only to versions of the game that have them; a version without them never sends what those parts describe. When a new version changes what the game sends, it asks you again before sending anything.
 
 Armored Crew is a tank game for Android phones and tablets and for iPhone and iPad, made by Matanya Asis, trading as As Is ("we", "us"). We are responsible for the information described here. Contact: matanya.asis288@gmail.com.
 
 ## The short version
 
-- On Android, the game shows a video ad **only when you choose to watch one** for coins (to triple a round's coins, or for free coins in the shop). There are no banners, no ads between rounds and no ads you didn't ask for. On iPhone and iPad this version shows no ads. The game has **no purchases** in this version.
+- On Android, iPhone and iPad, the game shows a video ad **only when you choose to watch one** for coins (to triple a round's coins, or for free coins in the shop). There are no banners, no ads between rounds and no ads you didn't ask for. The game has **no purchases** in this version.
 - To show those videos, the game uses **Unity LevelPlay** and the ad networks it works with. After your first game the game asks about ads. Outside the EEA, the UK, Switzerland and Israel the videos are there whatever you choose; your choice decides only whether they may be **personalised**. In the EEA, the UK, Switzerland and Israel, ads run only with the consent you give on a consent screen (see "Your ad choices").
 - There are **no sign-up accounts**, no email or password, no chat and no typing of names. Offline, your opponents are played by the game itself, on your device. **Online matches** are optional: only if you choose PLAY ONLINE does the game send what online play needs (see "Online play").
 - We never ask for your name, email, phone number, contacts, photos, microphone or location.
@@ -48,11 +48,12 @@ The online server is run for us by Supabase (in Frankfurt, Germany); Supabase, I
 
 We delete a player's online data after 12 months without online play. You can turn online play off in Settings at any time, and **Settings > Delete my online data** deletes your player number and everything kept with it straight away. If you no longer have the game, email us and we'll delete it.
 
-## Rewarded videos: Unity LevelPlay (Android)
+## Rewarded videos: Unity LevelPlay
 
 When you tap WATCH VIDEO, the game asks Unity LevelPlay (by Unity Technologies) for a video ad. LevelPlay runs an auction between ad networks (today ironSource Ads and Unity Ads, both from Unity Technologies; we update this list before adding another) and shows the winner's video. Google's ad networks are not used. To pick, show, count and pay for that video, and to prevent ad fraud, LevelPlay and those networks may collect:
 
-- your device's advertising ID (Android advertising ID);
+- your device's advertising ID: on Android, the Android advertising ID; on iPhone and iPad, the advertising identifier (IDFA) **only if you allow tracking** when iOS asks (see below), and otherwise none;
+- on iPhone and iPad, an identifier for apps from the same maker (IDFV), used only to count and pay for videos and prevent fraud, never to follow you across other companies' apps;
 - your IP address, and the approximate location (country, region) worked out from it;
 - device and app information, such as the device model, operating system, language, the game's version and screen size;
 - what happened with the ad: whether it was shown, finished, closed or tapped.
@@ -65,10 +66,12 @@ The game itself only counts, without any ID, how often a video was offered, watc
 
 - **Outside the EEA, the UK, Switzerland and Israel:** the privacy card after your first game has a PERSONALISED ADS switch (also in Settings). It starts **off** in the United States and Canada (the game counts you as there if the phone's region, SIM, network or time zone says so); elsewhere it starts on. You can switch it either way at any time, and the coins and videos you get are the same either way. On: LevelPlay and the networks may fit the videos you choose to watch to your interests. Off, or if you tap NO THANKS: the coin videos still work, but the game tells LevelPlay and every network that you have **not** consented to personalised ads and that your information **may not be sold or shared**, before any ad is asked for, and it contacts LevelPlay only when you first tap to watch a video, and from then on also when the game starts, so the next video is ready. Answering the privacy card again resets this. LevelPlay and the networks still receive the information listed above, to show, count and pay for the video you chose and to prevent fraud, and the game tells them not to use it to personalise ads or to sell or share it. How they handle it is set out in Unity's privacy policy. Until you answer the card, nothing is sent to them.
 - **In the EEA, the UK, Switzerland and Israel, and wherever the game can't tell where you are** (the game checks the phone's region, SIM and network country and time zone, and counts you as in these countries if any of them says so): after the privacy card, the game shows a consent screen from **InMobi Pte. Ltd. (InMobi CMP)**, a certified consent tool (IAB TCF). Ads run there only with the consent you give on that screen: to store and read information on your device (needed for any ad), and to build and use an ad profile (needed for personalised ads). The legal basis is that consent. InMobi receives your choices, your IP address and device information to record them, under InMobi's own privacy policy (published on inmobi.com). The consent screen itself lists every ad partner with a link to its privacy policy. The consent screen may ask again when the list of ad partners changes. You can reopen it any time with **Settings > AD CHOICES**, and withdrawing is as easy as giving consent: the videos stop being offered from then on. If you give no consent, nothing is sent to any ad partner.
+- **On iPhone and iPad, tracking:** the game asks iOS's "Allow to track" question **only if you switch PERSONALISED ADS on**, right after you do (and in the EEA, the UK, Switzerland and Israel, only if you also consented on the consent screen). With PERSONALISED ADS off or NO THANKS, it never asks and never tracks you. If you choose "Ask App Not to Track", the videos stay non-personalised and no advertising identifier is sent. Your answer never changes the coins or videos you get. You can change it any time in iOS Settings > Privacy & Security > Tracking.
+- **On iPhone and iPad, ad attribution:** the ad networks use Apple's SKAdNetwork (AdAttributionKit), which tells an advertiser that an ad led to an install without saying who you are; Apple runs it under its own privacy rules.
 - US residents: turn on **"Do not sell or share my info"** in the game's Settings and the game passes that to LevelPlay and every network, before any ad is asked for.
 
-**US state privacy notice.** If you live in a US state with a privacy law (such as California): on Android, the ad partners above receive identifiers (the advertising ID), internet activity (what happened with the ads) and approximate location from your IP address, to show, count and pay for the videos you choose and to prevent fraud. Only if you switch PERSONALISED ADS on is this information "shared" for cross-context behavioural advertising. We never sell information about players we know are under 16 without their opt-in, and in the US the switch starts off. You can opt out at any time with PERSONALISED ADS off or "Do not sell or share my info" in Settings. Online-play data and the anonymous totals are never sold or shared. For any request, email us.
-- On any phone you can reset your advertising ID or turn off ad personalisation: Android, Settings > Privacy > Ads (or Google > Ads).
+**US state privacy notice.** If you live in a US state with a privacy law (such as California): the ad partners above receive identifiers (the advertising ID where it is available, and on iPhone and iPad the IDFV), internet activity (what happened with the ads) and approximate location from your IP address, to show, count and pay for the videos you choose and to prevent fraud. Only if you switch PERSONALISED ADS on is this information "shared" for cross-context behavioural advertising. We never sell information about players we know are under 16 without their opt-in, and in the US the switch starts off. You can opt out at any time with PERSONALISED ADS off or "Do not sell or share my info" in Settings. Online-play data and the anonymous totals are never sold or shared. For any request, email us.
+- On any phone you can reset your advertising ID or turn off ad personalisation: Android, Settings > Privacy > Ads (or Google > Ads); iPhone and iPad, Settings > Privacy & Security > Tracking, and Apple Advertising.
 - The game tells every network it is not directed at children.
 - You never have to watch a video. Saying no thanks costs nothing.
 
@@ -81,7 +84,7 @@ Google Play and the App Store give developers their own reports, such as install
 ## What the game does not do
 
 - No ads you didn't choose: no banners and no ads between rounds or when the game starts.
-- No tracking SDK besides the ad SDK above; the game itself never reads your advertising ID, and on iPhone and iPad it never asks to track you.
+- No tracking SDK besides the ad SDK above; the game itself never reads or keeps your advertising ID, and on iPhone and iPad it asks to track you only as described under "Your ad choices".
 - No purchases. Things that will be sold later are not shown in this version.
 - No sign-up accounts, chat, free-text names or friends lists. Online play is optional and described above.
 - No permissions for your personal things: no location, camera, microphone, contacts or photos. The game uses the internet only for the anonymous totals (if you agree), for online play (if you choose it), for the videos you choose to watch (and, in the regions above, the consent screen) and for the links in Settings.
