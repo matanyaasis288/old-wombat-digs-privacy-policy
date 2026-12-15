@@ -56,6 +56,10 @@ When you tap WATCH VIDEO, the game asks Unity LevelPlay (by Unity Technologies) 
 - your IP address, and the approximate location (country, region) worked out from it;
 - device and app information, such as the device model, operating system, language, the game's version and screen size;
 - what happened with the ad: whether it was shown, finished, closed or tapped.
+- identifiers that LevelPlay and the networks create for the game on your device (such as Unity's own user or install ID);
+- when and how long you use the game (such as session times), to count retention and fit the ads they offer;
+- how the ad software performs (such as load times and errors), to keep it working;
+- any in-app purchases you make (Armored Crew has no purchases in this version, so there are none to send).
 
 They may use this to show ads that suit your interests only where your choices below allow it. Unity's privacy policy: https://unity.com/legal/game-player-and-app-user-privacy-policy
 
