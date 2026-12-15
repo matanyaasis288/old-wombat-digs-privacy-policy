@@ -1,6 +1,6 @@
 # Armored Crew: Privacy Policy
 
-**Version 2, effective [the day the version with rewarded videos reaches the stores].** (Version 1.1: 15 December 2026; Version 1: 13 December 2026.)
+**Version 2, effective 15 December 2026.** (Version 1.1: 15 December 2026; Version 1: 13 December 2026.) The parts about rewarded videos and online play apply only to versions of the game that have them; a version without them never sends what those parts describe. When a new version changes what the game sends, it asks you again before sending anything.
 
 Armored Crew is a tank game for Android phones and tablets and for iPhone and iPad, made by Matanya Asis, trading as As Is ("we", "us"). We are responsible for the information described here. Contact: matanya.asis288@gmail.com.
 
