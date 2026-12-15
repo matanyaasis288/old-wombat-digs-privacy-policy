@@ -50,7 +50,7 @@ We delete a player's online data after 12 months without online play. You can tu
 
 ## Rewarded videos: Unity LevelPlay (Android)
 
-When you tap WATCH VIDEO, the game asks Unity LevelPlay (by Unity Technologies) for a video ad. LevelPlay runs an auction between ad networks (ironSource Ads and Unity Ads, and others we may add later, listed in LevelPlay's own documentation) and shows the winner's video. Google's ad networks are not used. To pick, show, count and pay for that video, and to prevent ad fraud, LevelPlay and those networks may collect:
+When you tap WATCH VIDEO, the game asks Unity LevelPlay (by Unity Technologies) for a video ad. LevelPlay runs an auction between ad networks (today ironSource Ads and Unity Ads, both from Unity Technologies; we update this list before adding another) and shows the winner's video. Google's ad networks are not used. To pick, show, count and pay for that video, and to prevent ad fraud, LevelPlay and those networks may collect:
 
 - your device's advertising ID (Android advertising ID);
 - your IP address, and the approximate location (country, region) worked out from it;
