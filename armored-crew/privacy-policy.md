@@ -85,7 +85,7 @@ Google Play and the App Store give developers their own reports, such as install
 ## What the game does not do
 
 - No ads you didn't choose: no banners and no ads between rounds or when the game starts.
-- No tracking SDK besides the ad SDK above; the game itself never reads your advertising ID, and on iPhone and iPad it never asks to track you.
+- No tracking SDK besides the ad SDK above; the game itself only checks on your device whether you have opted out of ad tracking and never sends or keeps your advertising ID, and on iPhone and iPad it never asks to track you.
 - No purchases. Things that will be sold later are not shown in this version.
 - No sign-up accounts, chat, free-text names or friends lists. Online play is optional and described above.
 - No permissions for your personal things: no location, camera, microphone, contacts or photos. The game uses the internet only for the anonymous totals (if you agree), for online play (if you choose it), for the videos you choose to watch (and, in the regions above, the consent screen) and for the links in Settings.
@@ -94,7 +94,7 @@ Google Play and the App Store give developers their own reports, such as install
 
 The game is made for players aged 13 and over and is not directed at children under 13. Offline, it collects no personal information from anyone, children included. Online play uses a random player number and a name picked from a list, with no chat or free text, and the game tells the ad networks that it is not directed at children. If you have a question about a child's use of the game, email us and we'll help.
 
-**Age range from the store.** Some places (such as Texas, and from 2027 California, Utah and Louisiana) require app stores to share an age range with apps. When the game starts, it asks Google Play (Play Age Signals) or the App Store (Declared Age Range) for that range and, where it applies, whether a parent approved the game. The game uses the answer only on your device and only to apply these rules: under 18, PERSONALISED ADS stays off and nothing is sold or shared; under 13, the game shows no ads and online play stays off; if a parent has not approved or has withdrawn approval, the game asks you to get a parent's approval first. The game doesn't send the age range to us or to any ad partner, and doesn't keep it after the game closes. If the store gives no answer, the game plays as described above.
+**Age range from the store.** Some places (such as Texas, and from 2027 California, Utah and Louisiana) require app stores to share an age range with apps. When the game starts, it asks Google Play (Play Age Signals) or the App Store (Declared Age Range) for that range and, where it applies, whether a parent approved the game. The game uses the answer only on your device and only to apply these rules: under 18, PERSONALISED ADS stays off and nothing is sold or shared; under 13, the game shows no ads and online play stays off; if the store says a parent's approval is still pending or was declined, the game asks you to get a parent's approval first (if a parent withdraws approval, the store itself stops the game from opening). If the store says your age still needs to be verified, the game uses the under-18 ad rules until it knows more. The game doesn't send the age range to us or to any ad partner, and doesn't keep it after the game closes. If the store gives no answer, the game plays as described above.
 
 ## Your rights
 
