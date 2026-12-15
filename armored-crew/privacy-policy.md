@@ -1,50 +1,76 @@
 # Armored Crew: Privacy Policy
 
-**Version 2, effective [the day the version with rewarded videos reaches the stores].**
+**Version 2, effective [the day the version with rewarded videos reaches the stores].** (Version 1.1: 15 December 2026; Version 1: 13 December 2026.)
 
 Armored Crew is a tank game for Android phones and tablets and for iPhone and iPad, made by Matanya Asis, trading as As Is ("we", "us"). We are responsible for the information described here. Contact: matanya.asis288@gmail.com.
 
 ## The short version
 
-- The game shows a video ad **only when you choose to watch one** for coins (to triple a win's coins, or for free coins in the shop). There are no banners, no ads between rounds and no ads you didn't ask for. It has **no purchases** in this version.
-- To show those videos, the game uses **Unity LevelPlay** and the ad networks it works with. They receive your device's advertising ID and other device information, as described below.
-- There are **no accounts**, no sign-in, no chat and no typing of names. Your opponents in a round are played by the game itself, on your device.
+- On Android, the game shows a video ad **only when you choose to watch one** for coins (to triple a round's coins, or for free coins in the shop). There are no banners, no ads between rounds and no ads you didn't ask for. On iPhone and iPad this version shows no ads. The game has **no purchases** in this version.
+- To show those videos, the game uses **Unity LevelPlay** and the ad networks it works with. After your first game the game asks about ads. Outside the EEA, the UK, Switzerland and Israel the videos are there whatever you choose; your choice decides only whether they may be **personalised**. In the EEA, the UK, Switzerland and Israel, ads run only with the consent you give on a consent screen (see "Your ad choices").
+- There are **no sign-up accounts**, no email or password, no chat and no typing of names. Offline, your opponents are played by the game itself, on your device. **Online matches** are optional: only if you choose PLAY ONLINE does the game send what online play needs (see "Online play").
 - We never ask for your name, email, phone number, contacts, photos, microphone or location.
-- The game adds to **anonymous daily totals** on our game server (like "a round was finished on the snow map today"). They hold no ID of any kind, so they can't be traced to you or your device.
+- **Only if you agree**, the game adds to **anonymous daily totals** on our game server (like "a round was finished on the snow map today"). They hold no ID of any kind, so they can't be traced to you or your device. If you say no, nothing is sent.
 - Your progress and settings stay on your device.
 
 ## What stays on your device
 
-Your progress (crew level, coins, tanks, crew and looks), your settings (music, sound, vibration) and a local log of game events used for fixing bugs are saved only on your device. Uninstalling the game deletes all of it. We can't see it and can't restore it.
+Your progress (crew level, coins, tanks, crew and looks), your settings (music, sound, vibration, your game-stats choice) and a local log of game events are saved only on your device. Uninstalling the game deletes all of it. We can't see it and can't restore it.
 
 ## Anonymous daily totals
 
-To learn which parts of the game work, where players stop and whether the game runs smoothly, the game adds one to a daily total on our game server when certain things happen, for example: the game was opened, a round started or finished (with the map and your place), you left a round, you went up a crew level, you opened a screen, a session lasted 1 to 3 minutes, a round ran at 45 to 55 frames a second, or the game hit an error.
+Before your first game, the game shows this policy and asks you to agree to it. Agreeing sends nothing and turns nothing on.
 
-Each total is made of only: the day (UTC), the kind of event, one number for it (such as the map, a level or a band of minutes), the platform (Android or iOS) and the game's version. Nothing else is sent: no install ID, advertising ID, device ID, device model, name, country, progress or anything you typed. Every player's totals look the same, so they can't be linked to you, to your device or to each other.
+Nothing is sent before you choose. After your first game, the game asks whether it may count how the game is played. If you tap ACCEPT, the game starts adding to the anonymous daily totals described below from then on; nothing from before your choice is sent. If you tap NO THANKS, nothing is sent and the game deletes its on-device log of your first game. The game works the same either way. You can change your choice any time with the GAME STATS switch in Settings; switching it off stops all sending from then on.
 
-The server is run for us by Supabase (in Frankfurt, Germany). As with any internet connection, your IP address reaches the server so it can answer, but the game's totals don't store it, and we never use it to find out where you are. If the game is offline, nothing is sent and nothing is saved for later. Supabase's privacy policy: https://supabase.com/privacy
+To learn which parts of the game work, where players stop and whether the game runs smoothly, the game adds to daily totals on our game server when certain things happen, for example: the game was opened, a round started or finished (with the map, the mode and your place), you left or quit a round, a crate or power was used, you looked at or picked an item in the shop, you went up a level or rank, coins came in or went out, a session or a round lasted a certain time, a round ran at a certain frame rate, loading took a certain time, or the game hit an error or closed unexpectedly. If you play online, it also counts how long finding a match took and how smooth the connection was.
 
-## Rewarded videos: Unity LevelPlay
+Each total is made of only: the day (UTC), the kind of event, one small number for it (such as the map, a level, or a band of minutes, coins or days since you installed the game), one short game word (such as the game mode or an item's name), a running count and sum for that day, the platform (Android or iOS), whether it's a phone or a tablet, and the game's version. Once a day, the game also adds to totals of rough device types: a memory tier (low, middle or high), the main operating system version (such as Android 14 or iOS 18) and the graphics system. Nothing else is sent: no install ID, advertising ID, device ID, device model, name, country, language or anything you typed. Your totals are added to everyone else's, so they can't be linked to you, to your device or to each other.
 
-When you tap WATCH VIDEO, the game asks Unity LevelPlay (by Unity Technologies) for a video ad. LevelPlay runs an auction between ad networks (ironSource Ads and Unity Ads, and others we may add later, listed in LevelPlay's own documentation) and shows the winner's video. To pick, show, count and pay for that video, and to prevent ad fraud, LevelPlay and those networks may collect:
+The game collects these on your device and sends them together every few minutes while you play, and when you leave the game; each batch carries a one-time random number, kept for 7 days, so the server never counts the same batch twice. If the game is offline, it keeps at most a few hundred waiting entries on your device and sends them later. Switching GAME STATS off deletes whatever is waiting.
 
-- your device's advertising ID (Android advertising ID; on iPhone and iPad, the IDFA only if you allow tracking);
+The server is run for us by Supabase (in Frankfurt, Germany). As with any internet connection, your IP address reaches the server so it can answer. The game's totals don't store it, and we never use it to find out where you are; Supabase may keep it briefly in its own technical request logs, as its privacy policy describes. Because the totals can't be linked to anyone, totals already sent can't be picked out or removed. Supabase's privacy policy: https://supabase.com/privacy
+
+We count only with your consent (in the EU, the UK and Switzerland, the legal basis is your consent, GDPR Article 6(1)(a)), and you can withdraw it at any time with the GAME STATS switch. The totals are kept for as long as they help us improve the game.
+
+## Online play
+
+Online matches are optional, and offline play works without them. ONLINE MATCH and FRIENDS rooms stay off until you have answered the privacy card. The first time you tap one, the game explains what online play sends and asks PLAY ONLINE or NOT NOW. Nothing is sent for online play unless you choose PLAY ONLINE. NOT NOW plays an offline match against bots.
+
+If you play online, the game:
+- creates a **random player number** for your phone on our game server (an anonymous sign-in: no email, password, phone number or social account). A key for it is kept on your phone so you stay the same player;
+- sends your **player name**, which you pick from a list of words (such as IronBadger), your **crew level and rank**, your tank and its looks, your team colour, and **your moves during the round** (steering, shots and power use);
+- keeps what online features need with your player number, such as your **scores on the online leaderboards** and, if the game offers it, a **cloud copy of your progress**.
+
+Other players in your match see your player name, level, tank and colour, and what you do in the round. Leaderboards show your player name and scores. There is no chat and no free text, and the other players never see your IP address: all traffic goes through our server.
+
+The online server is run for us by Supabase (in Frankfurt, Germany); Supabase, Inc. is a US company and our processor for it. Your IP address reaches the server so it can answer, and Supabase may keep it briefly in its own technical request logs. We use this information only to run online play (in the EU, the UK and Switzerland, the legal basis is that you asked for it, GDPR Article 6(1)(b)). We don't use it for ads or sell it.
+
+We delete a player's online data after 12 months without online play. You can turn online play off in Settings at any time, and **Settings > Delete my online data** deletes your player number and everything kept with it straight away. If you no longer have the game, email us and we'll delete it.
+
+## Rewarded videos: Unity LevelPlay (Android)
+
+When you tap WATCH VIDEO, the game asks Unity LevelPlay (by Unity Technologies) for a video ad. LevelPlay runs an auction between ad networks (ironSource Ads and Unity Ads, and others we may add later, listed in LevelPlay's own documentation) and shows the winner's video. Google's ad networks are not used. To pick, show, count and pay for that video, and to prevent ad fraud, LevelPlay and those networks may collect:
+
+- your device's advertising ID (Android advertising ID);
 - your IP address, and the approximate location (country, region) worked out from it;
 - device and app information, such as the device model, operating system, language, the game's version and screen size;
 - what happened with the ad: whether it was shown, finished, closed or tapped.
 
-They may use this to show ads that suit your interests, unless the rules where you live or your choices below say otherwise. Unity's privacy policy: https://unity.com/legal/game-player-and-app-user-privacy-policy
+They may use this to show ads that suit your interests only where your choices below allow it. Unity's privacy policy: https://unity.com/legal/game-player-and-app-user-privacy-policy
 
-The game itself only counts, without any ID, how often a video was offered, watched, skipped or tapped (in the anonymous daily totals below). It never sees who you are.
+The game itself only counts, without any ID, how often a video was offered, watched, skipped or tapped, and only as part of the anonymous daily totals above (so only if GAME STATS is on). It never sees who you are.
 
 **Your ad choices**
 
-- In the European Economic Area, the UK and Switzerland, and wherever the game can't tell the country, the game tells LevelPlay that you have **not** consented to personalised ads, so you get only non-personalised ads.
+- **Outside the EEA, the UK, Switzerland and Israel:** the privacy card after your first game has a PERSONALISED ADS switch (also in Settings). On: LevelPlay and the networks may fit the videos you choose to watch to your interests. Off, or if you tap NO THANKS: the coin videos still work, but the game tells LevelPlay and every network that you have **not** consented to personalised ads and that your information **may not be sold or shared**, before any ad is asked for, and it contacts LevelPlay only when you first tap to watch a video. LevelPlay and the networks still receive the information listed above, to show, count and pay for the video you chose and to prevent fraud, and the game tells them not to use it to personalise ads or to sell or share it. How they handle it is set out in Unity's privacy policy. Until you answer the card, nothing is sent to them.
+- **In the EEA, the UK, Switzerland and Israel, and wherever the game can't tell where you are** (the game checks the phone's region, SIM and network country and time zone, and counts you as in these countries if any of them says so): after the privacy card, the game shows a consent screen from **InMobi Pte. Ltd. (InMobi CMP)**, a certified consent tool (IAB TCF). Ads run there only with the consent you give on that screen: to store and read information on your device (needed for any ad), and to build and use an ad profile (needed for personalised ads). The legal basis is that consent. InMobi receives your choices, your IP address and device information to record them: [InMobi's privacy notice link]. The consent screen may ask again when the list of ad partners changes. You can reopen it any time with **Settings > AD CHOICES**, and withdrawing is as easy as giving consent: the videos stop being offered from then on. If you give no consent, nothing is sent to any ad partner.
 - US residents: turn on **"Do not sell or share my info"** in the game's Settings and the game passes that to LevelPlay and every network, before any ad is asked for.
-- On any phone you can reset your advertising ID or turn off ad personalisation: Android, Settings > Privacy > Ads (or Google > Ads); iPhone and iPad, Settings > Privacy & Security > Tracking.
+- On any phone you can reset your advertising ID or turn off ad personalisation: Android, Settings > Privacy > Ads (or Google > Ads).
 - The game tells every network it is not directed at children.
 - You never have to watch a video. Saying no thanks costs nothing.
+
+Unity and some ad networks are based in the United States or other countries outside your own, so information they receive may be processed there under their own safeguards (described in their privacy policies).
 
 ## Statistics from the stores
 
@@ -53,22 +79,22 @@ Google Play and the App Store give developers their own reports, such as install
 ## What the game does not do
 
 - No ads you didn't choose: no banners and no ads between rounds or when the game starts.
-- No tracking SDK besides the ad SDK above, and the game itself never reads your advertising ID.
-- No purchases. Buttons for things that will be sold later say "Coming soon" and do nothing.
-- No accounts, cloud save, chat, friends lists or online play with other people.
-- No permissions for your personal things: no location, camera, microphone, contacts or photos. The game uses the internet only for the anonymous totals, the videos you choose to watch, and the links in Settings.
+- No tracking SDK besides the ad SDK above; the game itself never reads your advertising ID, and on iPhone and iPad it never asks to track you.
+- No purchases. Things that will be sold later are not shown in this version.
+- No sign-up accounts, chat, free-text names or friends lists. Online play is optional and described above.
+- No permissions for your personal things: no location, camera, microphone, contacts or photos. The game uses the internet only for the anonymous totals (if you agree), for online play (if you choose it), for the videos you choose to watch (and, in the regions above, the consent screen) and for the links in Settings.
 
 ## Children
 
-The game is made for players aged 13 and over and is not directed at children under 13. The game itself collects no personal information from anyone, children included, and it tells the ad networks that it is not directed at children. If you have a question about a child's use of the game, email us and we'll help.
+The game is made for players aged 13 and over and is not directed at children under 13. Offline, it collects no personal information from anyone, children included. Online play uses a random player number and a name picked from a list, with no chat or free text, and the game tells the ad networks that it is not directed at children. If you have a question about a child's use of the game, email us and we'll help.
 
 ## Your rights
 
-Because the daily totals can't be linked to anyone, we hold no personal information about you to show, correct, move or delete. The information LevelPlay and the ad networks hold is theirs: Unity's privacy policy above says how to ask Unity for access or deletion, and if you email us we will pass your request on. You can also reset your advertising ID at any time (see "Your ad choices"). Whatever is on your device, you control: uninstalling deletes it. Wherever you live (for example in the EU, the UK, Switzerland or California), you can email us with any question about your data, and you can complain to your local data protection authority.
+Because the daily totals can't be linked to anyone, they hold no personal information about you. If you play online, you can ask us to show, correct, export or delete what is kept with your player number (shown in Settings), and Settings > Delete my online data deletes it at once. The information LevelPlay and the ad networks hold is theirs: Unity's privacy policy says how to ask Unity for access or deletion, and if you email us we will pass your request on. You can also reset your advertising ID at any time. Whatever is on your device, you control: uninstalling deletes it. Wherever you live (for example in the EU, the UK, Switzerland or California), you can email us with any question about your data, and you can complain to your local data protection authority.
 
 ## Security
 
-The totals and the ad requests travel encrypted (HTTPS), and the server only adds to totals: the key in the game can't read anything back.
+The totals, online play and ad requests travel encrypted (HTTPS and secure websockets), and the server only adds to totals: the key in the game can't read anything back.
 
 ## Changes
 
