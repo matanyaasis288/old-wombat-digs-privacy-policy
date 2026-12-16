@@ -15,7 +15,17 @@ Armored Crew is a tank game for Android phones and tablets and for iPhone and iP
 
 ## What stays on your device
 
-Your progress (crew level, coins, tanks, crew and looks), your settings (music, sound, vibration, your game-stats choice) and a local log of game events are saved only on your device. Uninstalling the game deletes all of it. We can't see it and can't restore it.
+Your progress (crew level, coins, tanks, crew and looks), your settings (music, sound, vibration, your game-stats choice) and a local log of game events are saved only on your device. Uninstalling the game deletes all of it. We can't see it and can't restore it. Only if you turn on SAVE MY COINS (see below) is a copy of your progress also kept in your own Google or Apple account.
+
+## Saving your coins (SAVE MY COINS)
+
+SAVE MY COINS is **off** until you tap it in Settings. Nothing is saved, and no sign-in is asked, before that, and never for players the store reports as under 13. When you turn it on, the game uses **Google Play Games** (Android) or **Apple's iCloud and Game Center** (iPhone and iPad), which ask you to sign in with your own Google or Apple account if you are not already.
+
+- **What is saved:** the progress file only: your coins, XP, crew levels, owned tanks, paints, flags and land skins, what you wear, your anonymous online name, and your sound and control settings.
+- **What is not saved:** your privacy choices (you are asked again on a new phone), your online player number and sign-in tokens, anything about ads, and any analytics ID.
+- **Where it goes:** to your own Google or Apple account, under Google's or Apple's own privacy policy. We don't receive a copy, don't run a server for it and can't read it. We don't see your Google or Apple name or email.
+- **Two phones:** coins from each phone are added together; what you wear and your settings follow the most recent change. It does not carry from Android to iPhone or back.
+- **Turn it off:** SAVING: TURN OFF in Settings stops it; the copy in your Google or Apple account stays until you delete it there (Google Play Games: Settings > Delete Play Games account and data; iPhone: Settings > Apple Account > iCloud > Manage Storage).
 
 ## Anonymous daily totals
 
