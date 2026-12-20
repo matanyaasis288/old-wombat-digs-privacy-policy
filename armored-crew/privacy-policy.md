@@ -1,12 +1,13 @@
 # Armored Crew: Privacy Policy
 
-**Version 2.3, effective [the day the iPhone and iPad version with rewarded videos reaches the App Store].** (Version 2.2: 16 December 2026; Version 2: Version 1.1: 15 December 2026; Version 1: 13 December 2026.) The parts about rewarded videos and online play apply only to versions of the game that have them; a version without them never sends what those parts describe. When a new version changes what the game sends, it asks you again before sending anything.
+**Version 2.4, effective [the day the version with coin packs reaches Google Play or the App Store].** (Version 2.3: [the day the iPhone and iPad version with rewarded videos reached the App Store]; Version 2.2: 16 December 2026; Version 2: 15 December 2026; Version 1.1: 15 December 2026; Version 1: 13 December 2026.) The parts about rewarded videos, coin packs and online play apply only to versions of the game that have them; a version without them never sends what those parts describe. When a new version changes what the game sends, it asks you again before sending anything.
 
 Armored Crew is a tank game for Android phones and tablets and for iPhone and iPad, made by Matanya Asis, trading as As Is ("we", "us"). We are responsible for the information described here. Contact: matanya.asis288@gmail.com.
 
 ## The short version
 
-- On Android, iPhone and iPad, the game shows a video ad **only when you choose to watch one** for coins (to triple a round's coins, or for free coins in the shop). There are no banners, no ads between rounds and no ads you didn't ask for. The game has **no purchases** in this version.
+- On Android, iPhone and iPad, the game shows a video ad **only when you choose to watch one** for coins (to triple a round's coins, or for free coins in the shop). There are no banners, no ads between rounds and no ads you didn't ask for.
+- You can **buy packs of game coins** in the shop. Google Play or Apple takes the payment; we never see your card, name or store account (see "Coin packs").
 - To show those videos, the game uses **Unity LevelPlay** and the ad networks it works with. After your first game the game asks about ads. Outside the EEA, the UK, Switzerland and Israel the videos are there whatever you choose; your choice decides only whether they may be **personalised**. In the EEA, the UK, Switzerland and Israel, ads run only with the consent you give on a consent screen (see "Your ad choices").
 - There are **no sign-up accounts**, no email or password, no chat and no typing of names. Offline, your opponents are played by the game itself, on your device. **Online matches** are optional: only if you choose PLAY ONLINE does the game send what online play needs (see "Online play").
 - We never ask for your name, email, phone number, contacts, photos, microphone or location.
@@ -70,7 +71,7 @@ When you tap WATCH VIDEO, the game asks Unity LevelPlay (by Unity Technologies) 
 - identifiers that LevelPlay and the networks create for the game on your device (such as Unity's own user or install ID);
 - when and how long you use the game (such as session times), to count retention and fit the ads they offer;
 - how the ad software performs (such as load times and errors), to keep it working;
-- any in-app purchases you make (Armored Crew has no purchases in this version, so there are none to send).
+- nothing about coin packs you buy: the game does not tell LevelPlay about purchases.
 
 They may use this to show ads that suit your interests only where your choices below allow it. Unity's privacy policy: https://unity.com/legal/game-player-and-app-user-privacy-policy
 
@@ -91,6 +92,18 @@ The game itself only counts, without any ID, how often a video was offered, watc
 
 Unity and some ad networks are based in the United States or other countries outside your own, so information they receive may be processed there under their own safeguards (described in their privacy policies).
 
+## Coin packs
+
+In versions that have them, the shop's COINS tab sells packs of game coins for real money. Each pack shows its price in your own currency, as Google Play or the App Store sets it, before you tap it, and the store's own payment screen shows it again and asks you to confirm. Nothing is charged until you do. There are no random rewards for money: you always get the number of coins shown.
+
+**Payment** is handled entirely by Google Play (on Android) or Apple (on iPhone and iPad), under their own terms and privacy policies. We never see or keep your card or bank details, your name, your email or your store account. The store tells the game only which pack was paid for, with a transaction number. The game keeps the latest transaction numbers on your device so that one purchase can never add coins twice, and it adds the coins to your balance on your device (and to SAVE MY COINS, if you use it).
+
+**Unity In-App Purchasing.** The game talks to the store through Unity In-App Purchasing, a library made by Unity Technologies ("Unity"). When you tap a price, this library sends Unity a report of that purchase attempt and its result, for purchase reporting and so that purchases work. It holds: the pack, its price and currency, the purchase's transaction and order numbers and whether it was paid, cancelled or failed; the game's name and version and when it was installed; the device model, operating system, language settings, storage size and when the device was last started; on iPhone and iPad, the identifier Apple gives each app maker for your device (the IDFV); and an ID that Unity's library may create for this installation of the game. It does not include your advertising ID, your name or your store account, and the game never signs you in to Unity. Nothing is sent by this library if you never tap a price. Unity processes this on our behalf under its own [privacy policy](https://unity.com/legal/game-player-and-app-user-privacy-policy). In the EU, the UK and Switzerland, the legal basis for the purchase and for these reports is that you asked to buy (GDPR Article 6(1)(b)).
+
+**Refunds** go through the store you paid in: Google Play (play.google.com, Order history) or Apple (reportaproblem.apple.com).
+
+**Children and family settings:** the stores' own parental controls apply to every purchase, such as Google Family Link's purchase approval and Apple's Ask to Buy. While a purchase waits for approval, no coins are added; they arrive once the store says it was paid.
+
 ## Statistics from the stores
 
 Google Play and the App Store give developers their own reports, such as installs, crashes and app freezes, uninstall counts and ratings. They make these under their own privacy policies and your device's settings (on iPhone and iPad, crash reports are shared with developers only if you allow it in Settings > Privacy & Security > Analytics & Improvements). We see them only as totals and crash reports without your name.
@@ -99,9 +112,9 @@ Google Play and the App Store give developers their own reports, such as install
 
 - No ads you didn't choose: no banners and no ads between rounds or when the game starts.
 - No tracking SDK besides the ad SDK above; the game itself only checks on your device whether you have opted out of ad tracking and never sends or keeps your advertising ID, and on iPhone and iPad it asks to track you only as described under "Your ad choices".
-- No purchases. Things that will be sold later are not shown in this version.
+- No paid random rewards (no loot boxes) and no countdowns or "limited time" pressure on coin packs. Only coin packs are sold for money; tanks, paints, flags and land skins are bought with game coins or earned.
 - No sign-up accounts, chat, free-text names or friends lists. Online play is optional and described above.
-- No permissions for your personal things: no location, camera, microphone, contacts or photos. The game uses the internet only for the anonymous totals (if you agree), for online play (if you choose it), for the videos you choose to watch (and, in the regions above, the consent screen) and for the links in Settings.
+- No permissions for your personal things: no location, camera, microphone, contacts or photos. The game uses the internet only for the anonymous totals (if you agree), for online play (if you choose it), for the videos you choose to watch (and, in the regions above, the consent screen), for coin packs you choose to buy (see "Coin packs") and for the links in Settings.
 
 ## Children
 
@@ -119,7 +132,7 @@ The totals, online play and ad requests travel encrypted (HTTPS and secure webso
 
 ## Changes
 
-If the game adds purchases or any other feature that uses more information, this policy will be updated before that version reaches the stores, and the version number and date above will change. Older versions stay in this repository's history.
+If the game adds more things for sale or any other feature that uses more information, this policy will be updated before that version reaches the stores, and the version number and date above will change. Older versions stay in this repository's history.
 
 ## Contact
 
