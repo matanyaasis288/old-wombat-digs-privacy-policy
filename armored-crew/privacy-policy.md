@@ -16,17 +16,19 @@ Armored Crew is a tank game for Android phones and tablets and for iPhone and iP
 
 ## What stays on your device
 
-Your progress (crew level, coins, tanks, crew and looks), your settings (music, sound, vibration, your game-stats choice) and a local log of game events are saved only on your device. Uninstalling the game deletes all of it. We can't see it and can't restore it. Only if you turn on SAVE MY COINS (see below) is a copy of your progress also kept in your own Google or Apple account.
+Your progress (crew level, coins, tanks, crew and looks), your settings (music, sound, vibration, your game-stats choice) and a local log of game events are saved only on your device. Uninstalling the game deletes all of it. We can't see it and can't restore it. With SAVE MY COINS (see below), a copy of your progress is also kept in your own Google or Apple account.
 
-## Saving your coins (SAVE MY COINS)
+## Saving your coins, achievements and leaderboards (SAVE MY COINS)
 
-SAVE MY COINS is **off** until you tap it in Settings. Nothing is saved, and no sign-in is asked, before that, and never for players the store reports as under 13. When you turn it on, the game uses **Google Play Games** (Android) or **Apple's iCloud and Game Center** (iPhone and iPad), which ask you to sign in with your own Google or Apple account if you are not already.
+From version 1.1, SAVE MY COINS is **on** once you have answered the privacy card (whichever button you chose there, because that card is about game stats and ads, not about saving). Before that nothing is saved and no sign-in is asked, and it is never on for players the store reports as under 13. It uses **Google Play Games** (Android) or **Apple's iCloud and Game Center** (iPhone and iPad). If you are already signed in to Play Games or Game Center, the game signs in without asking; otherwise the store's own sign-in shows once when the game opens, for at most 3 launches in a row, and you can just close it. You can turn SAVE MY COINS off at any time in Settings. (In versions before 1.1, it is off until you tap it.)
+
+- **Achievements and leaderboards:** while you are signed in, the game sends your unlocked achievements and your scores to Google Play Games or Game Center. Other players may see them with your Play Games or Game Center name and picture, as your profile's visibility setting there allows (Google: everyone, friends only or only you; Apple: Game Center settings).
 
 - **What is saved:** the progress file only: your coins, XP, crew levels, owned tanks, paints, flags and land skins, what you wear, your anonymous online name, and your sound and control settings.
 - **What is not saved:** your privacy choices (you are asked again on a new phone), your online player number and sign-in tokens, anything about ads, and any analytics ID.
-- **Where it goes:** to your own Google or Apple account, under Google's or Apple's own privacy policy. We don't receive a copy, don't run a server for it and can't read it. We don't see your Google or Apple name or email.
+- **Where it goes:** to your own Google or Apple account, under Google's or Apple's own privacy policy. We don't receive a copy, don't run a server for it and can't read it. We don't see your Google or Apple name or email; the game itself receives only your Play Games or Game Center player ID and name, uses them only on your device for saving, achievements and leaderboards, and never sends them to us, to our online server or to any ad partner. The legal basis in the EU, the UK and Switzerland is that you use these features of your own account (GDPR Article 6(1)(b)).
 - **Two phones:** coins from each phone are added together; what you wear and your settings follow the most recent change. It does not carry from Android to iPhone or back.
-- **Turn it off:** SAVING: TURN OFF in Settings stops it; the copy in your Google or Apple account stays until you delete it there (Google Play Games: Settings > Delete Play Games account and data; iPhone: Settings > Apple Account > iCloud > Manage Storage).
+- **Turn it off:** the SAVE MY COINS switch in Settings stops saving, achievements and leaderboards, and the game no longer signs in or asks; the copy in your Google or Apple account stays until you delete it there (Google Play Games: Settings > Delete Play Games account and data; iPhone: Settings > Apple Account > iCloud > Manage Storage).
 
 ## Anonymous daily totals
 
