@@ -1,18 +1,17 @@
 # Armored Crew: Privacy Policy
 
-**Version 2.4, effective [the day the version with coin packs reaches Google Play or the App Store].** (Version 2.3: [the day the iPhone and iPad version with rewarded videos reached the App Store]; Version 2.2.1: 16 December 2026; Version 2.2: 16 December 2026; Version 2: 15 December 2026; Version 1.1: 15 December 2026; Version 1: 13 December 2026.) The parts about rewarded videos, coin packs and online play apply only to versions of the game that have them; a version without them never sends what those parts describe. When a new version changes what the game sends, it asks you again before sending anything.
+**Version 2.4, effective [the day version 1.1.0 of the game reaches Google Play or the App Store].** (Version 2.2.1: 16 December 2026; Version 2.2: 16 December 2026; Version 2: 15 December 2026; Version 1.1: 15 December 2026; Version 1: 13 December 2026.) The parts about rewarded videos and online play apply only to versions of the game that have them; a version without them never sends what those parts describe. When a new version changes what the game sends, it asks you again before sending anything.
 
 Armored Crew is a tank game for Android phones and tablets and for iPhone and iPad, made by Matanya Asis, trading as As Is ("we", "us"). We are responsible for the information described here. Contact: matanya.asis288@gmail.com.
 
 ## The short version
 
-- On Android, iPhone and iPad, the game shows a video ad **only when you choose to watch one** for coins (to triple a round's coins, or for free coins in the shop). There are no banners, no ads between rounds and no ads you didn't ask for.
-- You can **buy packs of game coins** in the shop. Google Play or Apple takes the payment; we never see your card, name or store account (see "Coin packs").
-- To show those videos, the game uses **Unity LevelPlay** and the ad networks it works with. The game asks about ads on its privacy card, which comes right after you agree to this policy (in some versions, after your first game). Outside the EEA and the UK the videos are there whatever you choose; your choice decides only whether they may be **personalised**. In the EEA and the UK the videos come only with the consent you give on a consent screen; if you say no there, the game offers no videos and contacts no ad partner (see "Your ad choices").
+- On Android, the game shows a video ad **only when you choose to watch one** for coins (to triple a round's coins, or for free coins in the shop). There are no banners, no ads between rounds and no ads you didn't ask for. On iPhone and iPad this version has no ad software and shows no ads. The game has **no purchases** in this version.
+- To show those videos on Android, the game uses **Unity LevelPlay** and the ad networks it works with. The game asks about ads on its privacy card, which comes right after you agree to this policy (in some versions, after your first game). Outside the EEA and the UK the videos are there whatever you choose; your choice decides only whether they may be **personalised**. In the EEA and the UK the videos come only with the consent you give on a consent screen; if you say no there, the game offers no videos and contacts no ad partner (see "Your ad choices").
 - There are **no sign-up accounts**, no email or password, no chat and no typing of names. Offline, your opponents are played by the game itself, on your device. **Online matches** are optional: only if you choose PLAY ONLINE does the game send what online play needs (see "Online play").
 - We never ask for your name, email, phone number, contacts, photos, microphone or location.
 - **Only if you agree**, the game adds to **anonymous daily totals** on our game server (like "a round was finished on the snow map today"). They hold no ID of any kind, so they can't be traced to you or your device. If you say no, nothing is sent.
-- Your progress and settings stay on your device.
+- Your progress and settings stay on your device, and a copy is kept in your own Google Play Games or Apple account with SAVE MY COINS, which also brings achievements and leaderboards (see below).
 
 ## What stays on your device
 
@@ -20,7 +19,7 @@ Your progress (crew level, coins, tanks, crew and looks), your settings (music, 
 
 ## Saving your coins, achievements and leaderboards (SAVE MY COINS)
 
-From version 1.1, SAVE MY COINS is **on** once you have answered the privacy card (whichever button you chose there, because that card is about game stats and ads, not about saving). Before that nothing is saved and no sign-in is asked, and it is never on for players the store reports as under 13. It uses **Google Play Games** (Android) or **Apple's iCloud and Game Center** (iPhone and iPad). If you are already signed in to Play Games or Game Center, the game signs in without asking; otherwise the store's own sign-in shows once when the game opens, for at most 3 launches in a row, and you can just close it. You can turn SAVE MY COINS off at any time in Settings. (In versions before 1.1, it is off until you tap it.)
+From version 1.1.0, SAVE MY COINS is **on** once you have answered the privacy card (whichever button you chose there, because that card is about game stats and ads, not about saving). Before that nothing is saved and no sign-in is asked, and it is never on for players the store reports as under 13. It uses **Google Play Games** (Android) or **Apple's iCloud and Game Center** (iPhone and iPad). If you are already signed in to Play Games or Game Center, the game signs in without asking; otherwise the store's own sign-in shows once when the game opens, for at most 3 launches in a row, and you can just close it. You can turn SAVE MY COINS off at any time in Settings. (In versions before 1.1.0, it is off until you tap it.)
 
 - **Achievements and leaderboards:** while you are signed in, the game sends your unlocked achievements and your scores to Google Play Games or Game Center. Other players may see them with your Play Games or Game Center name and picture, as your profile's visibility setting there allows (Google: everyone, friends only or only you; Apple: Game Center settings).
 
@@ -61,19 +60,20 @@ The online server is run for us by Supabase (in Frankfurt, Germany); Supabase, I
 
 We delete a player's online data after 12 months without online play. You can turn online play off in Settings at any time, and **Settings > Delete my online data** deletes your player number and everything kept with it straight away. If you no longer have the game, email us and we'll delete it.
 
-## Rewarded videos: Unity LevelPlay
+## Rewarded videos on Android: Unity LevelPlay
+
+This section applies to Android only: on iPhone and iPad, this version contains no ad software, shows no ads, never asks to track you and sends nothing to any ad partner.
 
 When you tap WATCH VIDEO, the game asks Unity LevelPlay (by Unity Technologies) for a video ad. LevelPlay runs an auction between ad networks (today ironSource Ads and Unity Ads, both from Unity Technologies; we update this list before adding another) and shows the winner's video. Google's ad networks are not used. To pick, show, count and pay for that video, and to prevent ad fraud, LevelPlay and those networks may collect:
 
-- your device's advertising ID: on Android, the Android advertising ID; on iPhone and iPad, the advertising identifier (IDFA) **only if you allow tracking** when iOS asks (see below), and otherwise none;
-- on iPhone and iPad, an identifier for apps from the same maker (IDFV), used only to count and pay for videos and prevent fraud, never to follow you across other companies' apps;
+- your device's Android advertising ID (unless you deleted it in your phone's settings);
 - your IP address, and the approximate location (country, region) worked out from it;
 - device and app information, such as the device model, operating system, language, the game's version and screen size;
 - what happened with the ad: whether it was shown, finished, closed or tapped.
 - identifiers that LevelPlay and the networks create for the game on your device (such as Unity's own user or install ID);
 - when and how long you use the game (such as session times), to count retention and fit the ads they offer;
 - how the ad software performs (such as load times and errors), to keep it working;
-- nothing about coin packs you buy: the game does not tell LevelPlay about purchases.
+- nothing about purchases: this version has none.
 
 They may use this to show ads that suit your interests only where your choices below allow it. Unity's privacy policy: https://unity.com/legal/game-player-and-app-user-privacy-policy
 
@@ -86,28 +86,18 @@ The game itself only counts, without any ID, how often a video was offered, watc
   - After you answer the privacy card (ACCEPT or NO THANKS; that answer is about game stats), the game shows a consent screen from **InMobi Pte. Ltd. (InMobi CMP)**, a certified consent tool (IAB TCF), where you choose whether information may be stored and read on your device and whether an ad profile may be built and used. The legal basis is that consent. With the first, the coin videos are offered; with both, they may be personalised. If you refuse the first, the game offers no videos and doesn't contact LevelPlay or any ad network; everything else in the game stays the same. InMobi receives your choices, your IP address and device information to record them, under InMobi's own privacy policy (published on inmobi.com). The consent screen itself lists every ad partner with a link to its privacy policy, and may ask again when that list changes. You can reopen it any time with **Settings > AD CHOICES**, and withdrawing is as easy as giving consent.
   - If InMobi's own check finds that these rules don't apply where you are, it shows no screen, and the privacy card decides instead, as outside these countries: ACCEPT (or PERSONALISED ADS on in Settings) allows personalised videos, NO THANKS keeps them non-personalised.
   - Until you answer the privacy card and the consent screen, nothing is sent to any ad partner. Players the store reports as under 13 never get ads.
-- **On iPhone and iPad, tracking:** the game asks iOS's "Allow to track" question **only if you switch PERSONALISED ADS on**, right after you do (and in the EEA and the UK, only if you also consented on the consent screen). With PERSONALISED ADS off or NO THANKS, it never asks and never tracks you. If you choose "Ask App Not to Track", the videos stay non-personalised and no advertising identifier is sent. Your answer never changes the coins or videos you get. You can change it any time in iOS Settings > Privacy & Security > Tracking.
-- **On iPhone and iPad, ad attribution:** the ad networks use Apple's SKAdNetwork (AdAttributionKit), which tells an advertiser that an ad led to an install without saying who you are; Apple runs it under its own privacy rules.
-- US residents: the privacy card and Settings > PRIVACY have a **"Do not sell or share my info"** switch. Turn it on and the game switches PERSONALISED ADS off and passes your choice to LevelPlay and every network, before any ad is asked for. If your phone tells apps you have opted out of ad tracking (for example a deleted Android advertising ID, or "Ask App Not to Track" on iPhone and iPad), the game treats that as "Do not sell or share" too.
+- US residents: the privacy card and Settings > PRIVACY have a **"Do not sell or share my info"** switch. Turn it on and the game switches PERSONALISED ADS off and passes your choice to LevelPlay and every network, before any ad is asked for. If your phone tells apps you have opted out of ad tracking (for example a deleted Android advertising ID), the game treats that as "Do not sell or share" too.
 
-**US state privacy notice.** If you live in a US state with a privacy law (such as California): the ad partners above receive identifiers (the advertising ID where it is available, and on iPhone and iPad the IDFV), internet activity (what happened with the ads) and approximate location from your IP address, to show, count and pay for the videos you choose and to prevent fraud. For adults, PERSONALISED ADS starts on in the US, which means this information may be "shared" for cross-context behavioural advertising (and that may count as a "sale" under some state laws) until you opt out. You can opt out at any time with "Do not sell or share my info" or PERSONALISED ADS off; the coins and videos stay the same. We never sell or share information about players we know are under 18, and for them the switch stays off. Online-play data and the anonymous totals are never sold or shared. For any request, email us.
-- On any phone you can reset your advertising ID or turn off ad personalisation: Android, Settings > Privacy > Ads (or Google > Ads); iPhone and iPad, Settings > Privacy & Security > Tracking, and Apple Advertising.
+**US state privacy notice.** If you live in a US state with a privacy law (such as California): the ad partners above receive identifiers (the Android advertising ID where it is available), internet activity (what happened with the ads) and approximate location from your IP address, to show, count and pay for the videos you choose and to prevent fraud. For adults, PERSONALISED ADS starts on in the US, which means this information may be "shared" for cross-context behavioural advertising (and that may count as a "sale" under some state laws) until you opt out. You can opt out at any time with "Do not sell or share my info" or PERSONALISED ADS off; the coins and videos stay the same. We never sell or share information about players we know are under 18, and for them the switch stays off. Online-play data and the anonymous totals are never sold or shared. For any request, email us.
+- On any phone you can reset your advertising ID or turn off ad personalisation: Android, Settings > Privacy > Ads (or Google > Ads).
 - The game tells every network it is not directed at children.
 - You never have to watch a video. Saying no thanks costs nothing.
 
 Unity and some ad networks are based in the United States or other countries outside your own, so information they receive may be processed there under their own safeguards (described in their privacy policies).
 
-## Coin packs
+## Purchases
 
-In versions that have them, the shop's COINS tab sells packs of game coins for real money. Each pack shows its price in your own currency, as Google Play or the App Store sets it, before you tap it, and the store's own payment screen shows it again and asks you to confirm. Nothing is charged until you do. There are no random rewards for money: you always get the number of coins shown.
-
-**Payment** is handled entirely by Google Play (on Android) or Apple (on iPhone and iPad), under their own terms and privacy policies. We never see or keep your card or bank details, your name, your email or your store account. The store tells the game only which pack was paid for, with a transaction number. The game keeps the latest transaction numbers on your device so that one purchase can never add coins twice, and it adds the coins to your balance on your device (and to SAVE MY COINS, if you use it).
-
-**Unity In-App Purchasing.** The game talks to the store through Unity In-App Purchasing, a library made by Unity Technologies ("Unity"). When you tap a price, this library sends Unity a report of that purchase attempt and its result, for purchase reporting and so that purchases work. It holds: the pack, its price and currency, the purchase's transaction and order numbers and whether it was paid, cancelled or failed; the game's name and version and when it was installed; the device model, operating system, language settings, storage size and when the device was last started; on iPhone and iPad, the identifier Apple gives each app maker for your device (the IDFV); and an ID that Unity's library may create for this installation of the game. It does not include your advertising ID, your name or your store account, and the game never signs you in to Unity. Nothing is sent by this library if you never tap a price. Unity processes this on our behalf under its own [privacy policy](https://unity.com/legal/game-player-and-app-user-privacy-policy). In the EU, the UK and Switzerland, the legal basis for the purchase and for these reports is that you asked to buy (GDPR Article 6(1)(b)).
-
-**Refunds** go through the store you paid in: Google Play (play.google.com, Order history) or Apple (reportaproblem.apple.com).
-
-**Children and family settings:** the stores' own parental controls apply to every purchase, such as Google Family Link's purchase approval and Apple's Ask to Buy. While a purchase waits for approval, no coins are added; they arrive once the store says it was paid.
+This version sells nothing for real money: there are no purchases on Android, iPhone or iPad. If a later version adds them, this policy will say what they send before that version reaches the stores.
 
 ## Statistics from the stores
 
@@ -116,10 +106,10 @@ Google Play and the App Store give developers their own reports, such as install
 ## What the game does not do
 
 - No ads you didn't choose: no banners and no ads between rounds or when the game starts.
-- No tracking SDK besides the ad SDK above; the game itself only checks on your device whether you have opted out of ad tracking and never sends or keeps your advertising ID, and on iPhone and iPad it asks to track you only as described under "Your ad choices".
-- No paid random rewards (no loot boxes) and no countdowns or "limited time" pressure on coin packs. Only coin packs are sold for money; tanks, paints, flags and land skins are bought with game coins or earned.
+- No tracking SDK besides the ad SDK above on Android; the game itself only checks on your device whether you have opted out of ad tracking and never sends or keeps your advertising ID. On iPhone and iPad there is no ad or tracking software at all, and the game never asks to track you.
+- Nothing is sold for real money in this version, and there are no paid random rewards (no loot boxes). Tanks, paints, flags and land skins are bought with game coins or earned.
 - No sign-up accounts, chat, free-text names or friends lists. Online play is optional and described above.
-- No permissions for your personal things: no location, camera, microphone, contacts or photos. The game uses the internet only for the anonymous totals (if you agree), for online play (if you choose it), for the videos you choose to watch (and, in the regions above, the consent screen), for coin packs you choose to buy (see "Coin packs") and for the links in Settings.
+- No permissions for your personal things: no location, camera, microphone, contacts or photos. The game uses the internet only for the anonymous totals (if you agree), for online play (if you choose it), for the videos you choose to watch on Android (and, in the regions above, the consent screen), for SAVE MY COINS, achievements and leaderboards through Google Play Games or Game Center, and for the links in Settings.
 
 ## Children
 
@@ -137,7 +127,7 @@ The totals, online play and ad requests travel encrypted (HTTPS and secure webso
 
 ## Changes
 
-If the game adds more things for sale or any other feature that uses more information, this policy will be updated before that version reaches the stores, and the version number and date above will change. Older versions stay in this repository's history.
+If the game adds purchases or any other feature that uses more information, this policy will be updated before that version reaches the stores, and the version number and date above will change. Older versions stay in this repository's history.
 
 ## Contact
 
