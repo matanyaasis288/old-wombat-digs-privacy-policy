@@ -1,6 +1,6 @@
 # Armored Crew: Privacy Policy
 
-**Version 2.4, effective [DATE: fill in on the day the game version with this policy is submitted].** (Version 2.3: 23 December 2026; Version 2.2.1: 16 December 2026; Version 2.2: 16 December 2026; Version 2: 15 December 2026; Version 1.1: 15 December 2026; Version 1: 13 December 2026.) The parts about rewarded videos and online play apply only to versions of the game that have them; a version without them never sends what those parts describe. When a new version changes what the game sends, it asks you again before sending anything.
+**Version 2.4, effective 26 December 2026.** (Version 2.3: 23 December 2026; Version 2.2.1: 16 December 2026; Version 2.2: 16 December 2026; Version 2: 15 December 2026; Version 1.1: 15 December 2026; Version 1: 13 December 2026.) The parts about rewarded videos and online play apply only to versions of the game that have them; a version without them never sends what those parts describe. When a new version changes what the game sends, it asks you again before sending anything.
 
 Armored Crew is a tank game for Android phones and tablets and for iPhone and iPad, made by Matanya Asis, trading as As Is ("we", "us"). We are responsible for the information described here. Contact: matanya.asis288@gmail.com.
 
@@ -48,7 +48,7 @@ We count only with your consent (in the EU, the UK and Switzerland, the legal ba
 
 ## Ad measurement on Android: Google Analytics for Firebase
 
-This section applies only to versions of the game for Android that have it; the game on iPhone and iPad does not send any of this. It is separate from the anonymous daily totals above, which hold no ID: these four events go to Google and carry a random app ID.
+This section applies only to versions of the game for Android that have it (from version 1.1.3; earlier versions never send any of this); the game on iPhone and iPad does not send any of this. It is separate from the anonymous daily totals above, which hold no ID: these four events go to Google and carry a random app ID.
 
 - **When:** only after you tap ACCEPT with GAME STATS on (also in Settings), and for as long as it stays on. Nothing is sent before you choose, after NO THANKS, or for players the store reports as under 13. Switching GAME STATS off stops it and resets the random app ID.
 - **What the game sends:** only these four events of its own, each once: you started a second round; you finished your first round; you finished three rounds; you trained a crew member. No other details, no name, account, email or advertising ID go with them, and the game does not send or use your advertising ID for this. Google's software also records a few events by itself, such as when the game is first opened, when a session starts, how long it is in use and when it is updated, with no more details.
